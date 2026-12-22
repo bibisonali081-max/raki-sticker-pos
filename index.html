@@ -1,0 +1,2614 @@
+<!DOCTYPE html><html lang="bn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#31302D">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="রকি স্টিকার ঘর">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 128 128&#39;%3E%3Crect width=&#39;128&#39; height=&#39;128&#39; rx=&#39;28&#39; fill=&#39;%239B2F00&#39;/%3E%3Crect x=&#39;8&#39; y=&#39;8&#39; width=&#39;112&#39; height=&#39;112&#39; rx=&#39;22&#39; fill=&#39;none&#39; stroke=&#39;%23FFDBD0&#39; stroke-width=&#39;4&#39;/%3E%3Ctext x=&#39;64&#39; y=&#39;84&#39; font-size=&#39;68&#39; font-weight=&#39;700&#39; text-anchor=&#39;middle&#39; fill=&#39;%23FFECE7&#39; font-family=&#39;sans-serif&#39;%3E%E0%A6%B0%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 128 128&#39;%3E%3Crect width=&#39;128&#39; height=&#39;128&#39; rx=&#39;28&#39; fill=&#39;%239B2F00&#39;/%3E%3Ctext x=&#39;64&#39; y=&#39;84&#39; font-size=&#39;68&#39; font-weight=&#39;700&#39; text-anchor=&#39;middle&#39; fill=&#39;%23FFECE7&#39; font-family=&#39;sans-serif&#39;%3E%E0%A6%B0%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%E0%A6%B0%E0%A6%95%E0%A6%BF%20%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%98%E0%A6%B0%20POS%22%2C%22short_name%22%3A%22%E0%A6%B0%E0%A6%95%E0%A6%BF%20POS%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23FCF9F4%22%2C%22theme_color%22%3A%22%2331302D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%200%20128%20128%27%253E%253Crect%2520width%3D%27128%27%2520height%3D%27128%27%2520rx%3D%2728%27%2520fill%3D%27%25239B2F00%27%2F%253E%253Ctext%2520x%3D%2764%27%2520y%3D%2784%27%2520font-size%3D%2768%27%2520font-weight%3D%27700%27%2520text-anchor%3D%27middle%27%2520fill%3D%27%2523FFECE7%27%2520font-family%3D%27sans-serif%27%253E%25E0%25A6%25B0%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+  <title>রকি স্টিকার ঘর — POS ও দোকানের হিসাব (মোবাইল)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dca68cd24919086e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#006D30',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#92F5A4',
+        'light-on-secondary-container': '#007233',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069DE',
+        'light-on-tertiary-container': '#ECF0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#79DB8D',
+        'dark-on-secondary': '#003916',
+        'dark-secondary-container': '#007635',
+        'dark-on-secondary-container': '#97FAA8',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#0069DE',
+        'dark-on-tertiary-container': '#ECF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Tiro Bangla"', 'sans-serif'],
+        'headline': ['"Tiro Bangla"', 'sans-serif'],
+        'title': ['"Hind Siliguri"', 'sans-serif'],
+        'body': ['"Hind Siliguri"', 'sans-serif'],
+        'label': ['"Hind Siliguri"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky App Header -->
+    <header class="sticky top-0 z-30 bg-light-inverse-surface text-light-inverse-on-surface px-page-margin py-gutter-sm border-b border-light-outline-variant">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md">র</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-inverse-on-surface truncate">রকি স্টিকার ঘর</h1>
+            <p class="flex items-center gap-gutter-xs text-light-inverse-primary">
+              <span class="w-2 h-2 rounded-full bg-light-secondary-container" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm truncate">হিসাব ও POS সিঙ্ক চালু</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <button id="togglePrivacyBtn" type="button" aria-label="লাভ লুকান বা দেখান" title="লাভ লুকান/দেখান" class="p-gutter-xs rounded bg-light-surface-container-lowest/15 text-light-inverse-on-surface">
+            <span id="privacyIcon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+          </button>
+          <button id="openBackupBtn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">cloud_upload</span>
+            <span data-design-text-token="label-sm">ব্যাকআপ</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-24 flex flex-col gap-gutter-md">
+
+      <!-- VIEW 1: DASHBOARD (দোকানের হিসাব) -->
+      <section id="view-dashboard" class="flex flex-col gap-gutter-md">
+        <!-- Quick-Launch Store Banner -->
+        <div class="p-gutter-md rounded-md bg-light-inverse-surface text-light-inverse-on-surface flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center font-display text-headline-md shrink-0">র</div>
+              <div class="flex flex-col min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md truncate">রকি স্টিকার ঘর — প্রো POS</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-primary">বিলিং, স্টক ও ৫টি ক্যাশ বক্স একসাথে</span>
+              </div>
+            </div>
+          </div>
+          <button id="dashGoPosBtn" type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="label-lg">নতুন বিল / বিক্রি</span>
+          </button>
+        </div>
+
+        <!-- 4 Summary Cards -->
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <article class="h-full p-gutter-md rounded-md bg-light-secondary text-light-on-secondary flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">মোট নগদ (৪ বক্স)</span>
+            </div>
+            <p id="dashTotalCash" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums">₹12,850</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm opacity-90">হাতে থাকা মোট নগদ</span>
+          </article>
+
+          <article class="h-full p-gutter-md rounded-md bg-light-tertiary text-light-on-tertiary flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">৫. অনলাইন ক্যাশ</span>
+            </div>
+            <p id="dashTotalUpi" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums">₹8,420</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm opacity-90">সব কাজের মোট অনলাইন</span>
+          </article>
+
+          <article class="h-full p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">আজকের আয় ও খরচ</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">আয়:</span>
+                <span id="dashTodayIncome" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-secondary">₹2,450</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-error">খরচ:</span>
+                <span id="dashTodayExpense" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-error">₹650</span>
+              </div>
+            </div>
+          </article>
+
+          <button id="dashDueCardBtn" type="button" class="h-full p-gutter-sm rounded-md bg-light-surface-variant border border-light-outline-variant text-left flex flex-col justify-between gap-gutter-xs transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <div class="flex items-center justify-between w-full">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">মোট বাকি পাওনা</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+            </div>
+            <p id="dashTotalDue" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-primary">₹3,200</p>
+            <span id="dashDueCount" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">৩ জন কাস্টমার বাকি</span>
+          </button>
+        </div>
+
+        <!-- Live Store & Capital Strip -->
+        <div class="grid grid-cols-2 gap-gutter-xs items-stretch">
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-xs">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">মোট স্টক</span>
+              <span id="dashStockQty" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0 পিস</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">inventory</span>
+          </div>
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-xs">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">স্টকের পুঁজি</span>
+              <span id="dashStockCost" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">₹0</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-tertiary" aria-hidden="true">account_balance_wallet</span>
+          </div>
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-xs">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">সম্ভাব্য লাভ</span>
+              <span id="dashPotentialProfit" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-secondary">₹0</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">savings</span>
+          </div>
+          <button id="dashLowStockBtn" type="button" class="p-gutter-sm rounded-md bg-light-error-container text-light-on-error-container flex items-center justify-between gap-gutter-xs text-left">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">কম স্টক অ্যালার্ট</span>
+              <span id="dashLowStockCount" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">0টি আইটেম</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">warning</span>
+          </button>
+        </div>
+
+        <!-- 8-Tile Rich Store Features Grid -->
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">দোকানের সব ফিচার এক ট্যাপে</h2>
+          <div class="grid grid-cols-4 gap-gutter-xs items-stretch">
+            <button id="dashQuickPosBtn" type="button" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">point_of_sale</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">মাল বিক্রি</span>
+            </button>
+            <button id="dashQuickStockBtn" type="button" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">add_box</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">নতুন স্টক</span>
+            </button>
+            <button id="dashQuickPurchaseBtn" type="button" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-tertiary" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">মাল কেনা</span>
+            </button>
+            <button id="dashQuickScanBtn" type="button" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">qr_code_scanner</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">বারকোড</span>
+            </button>
+            <button id="toggleProfitBtn" type="button" aria-expanded="false" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">trending_up</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">লাভ / লস</span>
+            </button>
+            <button id="toggleLedgerBtn" type="button" aria-expanded="false" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-tertiary" aria-hidden="true">table_chart</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">হিসাবপত্র</span>
+            </button>
+            <button id="dashOpenLowStockBtn" type="button" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-error" aria-hidden="true">production_quantity_limits</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">কম স্টক</span>
+            </button>
+            <button id="dashOpenOwnerCostBtn" type="button" class="p-gutter-xs py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">lock</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">কেনা দাম</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- One-Click Profit/Loss & Ledger Sheet Panels -->
+        <div class="flex flex-col gap-gutter-sm">
+
+          <div id="panelProfitLoss" hidden class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">আজকের লাভ / লস হিসাব</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">লাইভ হিসাব</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-xs">
+              <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">আজকের আয় / বিক্রি</span>
+                <span id="plIncome" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-secondary">₹0</span>
+              </div>
+              <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">আজকের খরচ / মাল</span>
+                <span id="plExpense" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-error">₹0</span>
+              </div>
+              <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">স্টকে আনুমানিক লাভ</span>
+                <span id="plStockProfit" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-tertiary">₹0</span>
+              </div>
+              <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">আজকের নেট লাভ / লস</span>
+                <span id="plNetProfit" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-secondary">₹0</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="panelLedgerSheet" hidden class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">দোকানের হিসাবপত্র</h3>
+              <button id="copySheetBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span data-design-text-token="label-sm">কপি করুন</span>
+              </button>
+            </div>
+            <div id="ledgerSheetRows" class="flex flex-col gap-gutter-xs"></div>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">দ্রুত হিসাব লিখুন</h2>
+          <div class="grid grid-cols-4 gap-gutter-xs items-stretch">
+            <button data-entry-type="income" type="button" class="h-full p-gutter-sm rounded-md bg-light-secondary-container text-light-on-secondary-container flex flex-col items-center justify-center gap-gutter-xs transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-center">আয় / বিক্রি</span>
+            </button>
+
+            <button data-entry-type="expense" type="button" class="h-full p-gutter-sm rounded-md bg-light-error-container text-light-on-error-container flex flex-col items-center justify-center gap-gutter-xs transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">remove_circle</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-center">খরচ / মাল</span>
+            </button>
+
+            <button data-entry-type="transfer" type="button" class="h-full p-gutter-sm rounded-md bg-light-tertiary-container text-light-on-tertiary-container flex flex-col items-center justify-center gap-gutter-xs transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">swap_horiz</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-center">ট্রান্সফার</span>
+            </button>
+
+            <button id="openTallyBtn" type="button" class="h-full p-gutter-sm rounded-md bg-light-inverse-surface text-light-inverse-on-surface flex flex-col items-center justify-center gap-gutter-xs transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-center">ক্যাশ মিলানো</span>
+            </button>
+          </div>
+          <button id="openPurchaseBtn" type="button" class="w-full py-gutter-sm px-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg flex items-center justify-center gap-gutter-xs transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">add_shopping_cart</span>
+            <span data-design-text-token="label-lg">মাল কেনা / স্টক ইন করুন</span>
+          </button>
+        </div>
+
+        <!-- 5 Cash Drawers -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">inventory_2</span>
+              <span>৫টি ক্যাশ বক্স</span>
+            </h2>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">৪ নগদ + ১ অনলাইন</span>
+          </div>
+          <div id="drawersContainer" class="flex flex-col gap-gutter-xs"></div>
+        </div>
+
+        <!-- Recent Transactions -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">সাম্প্রতিক লেনদেন</h2>
+            <button id="seeAllHistoryBtn" type="button" class="font-label text-label-lg text-light-primary hover:underline">
+              <span data-design-text-token="label-lg">সব দেখুন →</span>
+            </button>
+          </div>
+          <div id="recentTransactionsList" class="flex flex-col gap-gutter-xs"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: POS BILLING (মাল বিক্রি — সম্পূর্ণ আলাদা) -->
+      <section id="view-pos" hidden class="flex flex-col gap-gutter-md">
+        <!-- Always-Visible Billing Counter -->
+        <div id="posCartPanel" class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-primary flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">point_of_sale</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">বিলিং কাউন্টার</h2>
+              <span id="cartCountBadge" data-design-text-token="label-sm" class="px-gutter-xs py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums">0টি</span>
+            </div>
+            <button id="clearCartBtn" type="button" class="font-label text-label-sm text-light-error hover:underline">
+              <span data-design-text-token="label-sm">খালি করুন</span>
+            </button>
+          </div>
+
+          <!-- Quick Service / Key / Xerox / Labor Add -->
+          <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">দ্রুত কাজ / সার্ভিস বিলে যোগ (চাবি, জেরক্স, মজুরি):</span>
+            <div class="grid grid-cols-4 gap-gutter-xs">
+              <button data-quick-svc="চাবি তৈরি" data-quick-box="drawer-2" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">+ চাবি</button>
+              <button data-quick-svc="জেরক্স ও ছবি" data-quick-box="drawer-3" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">+ জেরক্স</button>
+              <button data-quick-svc="মজুরি" data-quick-box="drawer-1" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">+ মজুরি</button>
+              <button data-quick-svc="হেলমেট" data-quick-box="drawer-4" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">+ হেলমেট</button>
+            </div>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <input id="quickSvcName" type="text" placeholder="কাজের নাম (যেমন: চাবি)" class="flex-1 min-w-0 px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+              <input id="quickSvcPrice" type="number" min="1" placeholder="₹ টাকা" class="w-24 px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+              <button id="addQuickSvcBtn" type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+                <span data-design-text-token="label-sm">যোগ</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Cart Items List -->
+          <div id="posCartItems" class="flex flex-col gap-gutter-xs"></div>
+
+          <!-- Big Tappable Cash Box Selector -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">কোন ক্যাশ বক্সে টাকা নেবেন? (এক ট্যাপে বাছুন)</span>
+            <select id="posPayTarget" hidden>
+              <option value="drawer-1">১. মেইন ক্যাশ (সব কাজ ও মজুরি)</option>
+              <option value="drawer-2">২. চাবি ক্যাশ</option>
+              <option value="drawer-3">৩. জেরক্স ও পাসপোর্ট ছবি</option>
+              <option value="drawer-4">৪. হেলমেট ক্যাশ</option>
+              <option value="online-main">৫. অনলাইন ক্যাশ — মেইন/মজুরি</option>
+              <option value="online-key">৫. অনলাইন ক্যাশ — চাবি</option>
+              <option value="online-xerox">৫. অনলাইন ক্যাশ — জেরক্স ও ছবি</option>
+              <option value="online-helmet">৫. অনলাইন ক্যাশ — হেলমেট</option>
+            </select>
+            <div id="posPayBoxButtons" class="grid grid-cols-3 gap-gutter-xs">
+              <button data-pay-box="drawer-1" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm text-center">১. মেইন ক্যাশ</button>
+              <button data-pay-box="drawer-2" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">২. চাবি</button>
+              <button data-pay-box="drawer-3" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">৩. জেরক্স/ছবি</button>
+              <button data-pay-box="drawer-4" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">৪. হেলমেট</button>
+              <button data-pay-box="online" type="button" class="col-span-2 py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">৫. অনলাইন ক্যাশ (UPI)</button>
+            </div>
+            <div id="posOnlinePartRow" hidden class="grid grid-cols-4 gap-gutter-xs pt-gutter-xs">
+              <button data-online-part="online-main" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm text-center">মেইন</button>
+              <button data-online-part="online-key" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">চাবি</button>
+              <button data-online-part="online-xerox" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">জেরক্স</button>
+              <button data-online-part="online-helmet" type="button" class="py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center">হেলমেট</button>
+            </div>
+          </div>
+
+          <!-- Discount + Net Total + Checkout -->
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant shrink-0">ডিসকাউন্ট / ছাড় (₹):</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button id="discMinusBtn" type="button" aria-label="ডিসকাউন্ট কমান" class="w-8 h-8 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md text-light-on-surface flex items-center justify-center">-</button>
+              <input id="posDiscountInput" type="number" min="0" value="0" class="w-20 px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md tabular-nums text-center text-light-error">
+              <button id="discPlusBtn" type="button" aria-label="ডিসকাউন্ট বাড়ান" class="w-8 h-8 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md text-light-on-surface flex items-center justify-center">+</button>
+            </div>
+          </div>
+
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">মোট: <span id="cartGrossTotal" class="font-mono">₹0</span> · ছাড়: <span id="cartDiscountDisplay" class="font-mono text-light-error">₹0</span></span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">নেট জমা: <span id="cartNetTotal" class="font-mono text-light-secondary tabular-nums">₹0</span></span>
+            </div>
+            <button id="checkoutCartBtn" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg shrink-0">
+              <span data-design-text-token="label-lg">বিল সম্পন্ন করুন</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Search & Category Filter -->
+        <div class="flex items-center gap-gutter-xs">
+          <label class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span class="sr-only font-label text-label-lg" data-design-text-token="label-lg">আইটেম খুঁজুন</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-title-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+              <input id="searchInput" type="search" placeholder="নাম বা বারকোড খুঁজুন..." class="w-full pl-10 pr-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+          <button id="openScanBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_scanner</span>
+            <span data-design-text-token="label-lg">স্ক্যান</span>
+          </button>
+        </div>
+
+        <div id="posCategoryChips" class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs">
+          <button data-pos-cat="all" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+            <span data-design-text-token="label-sm">সব</span>
+          </button>
+          <button data-pos-cat="helmet" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">
+            <span data-design-text-token="label-sm">হেলমেট</span>
+          </button>
+          <button data-pos-cat="sticker" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">
+            <span data-design-text-token="label-sm">স্টিকার ও র‍্যাপ</span>
+          </button>
+          <button data-pos-cat="other" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">
+            <span data-design-text-token="label-sm">লাইট ও অন্যান্য</span>
+          </button>
+        </div>
+
+        <div id="itemsList" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- VIEW 2B: STOCK / INVENTORY (স্টক ও নতুন মাল — সম্পূর্ণ আলাদা) -->
+      <section id="view-stock" hidden class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">স্টক ও নতুন মাল</h2>
+          <button id="stockTabPurchaseBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+            <span data-design-text-token="label-sm">মাল কেনা / স্টক ইন</span>
+          </button>
+        </div>
+        <form id="addItemForm" class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">নতুন আইটেম তৈরি করুন</h3>
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">আইটেমের নাম</span>
+            <input id="itemName" type="text" required placeholder="যেমন: হেলমেট / ব্যাক স্টিকার" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+          </label>
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">বারকোড নম্বর (খালি রাখলে অটো তৈরি হবে)</span>
+            <input id="itemBarcode" type="text" placeholder="যেমন: RSG-1007" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant">
+          </label>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">বিক্রি দাম (₹)</span>
+              <input id="itemPrice" type="number" min="1" required placeholder="১৮০" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">কেনা দাম (গোপন)</span>
+              <input id="itemCostPrice" type="number" min="0" placeholder="১২০" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">স্টক</span>
+              <input id="itemQty" type="number" min="0" required placeholder="১০" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">নতুন আইটেম যোগ করুন</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- VIEW 3: DUE & ADVANCE LEDGER (বাকি ও অগ্রিম) -->
+      <section id="view-due" hidden class="flex flex-col gap-gutter-md">
+        <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">কাস্টমারদের কাছে মোট পাওনা</span>
+            <h2 id="duePageTotal" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-primary">₹3,200</h2>
+          </div>
+          <button data-entry-type="advance" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+            <span data-design-text-token="label-sm">বাকি / অগ্রিম লিখুন</span>
+          </button>
+        </div>
+
+        <div id="dueListContainer" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- VIEW 4: TRANSACTION HISTORY (ইতিহাস) -->
+      <section id="view-history" hidden class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-xs flex-wrap">
+          <button data-hist-filter="all" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+            <span data-design-text-token="label-sm">সব</span>
+          </button>
+          <button data-hist-filter="income" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">আয় / বিক্রি</span>
+          </button>
+          <button data-hist-filter="expense" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">খরচ</span>
+          </button>
+          <button data-hist-filter="transfer" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">ট্রান্সফার</span>
+          </button>
+          <button data-hist-filter="tracks" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">ট্র্যাক ভিউ</span>
+          </button>
+        </div>
+        <div id="fullHistoryList" class="flex flex-col gap-gutter-xs"></div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="প্রধান মেনু" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-5">
+        <button data-nav="dashboard" type="button" class="py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">হিসাব</span>
+        </button>
+        <button data-nav="pos" type="button" class="py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">point_of_sale</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">মাল বিক্রি</span>
+        </button>
+        <button data-nav="stock" type="button" class="py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">স্টক</span>
+        </button>
+        <button data-nav="due" type="button" class="py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">বাকি</span>
+        </button>
+        <button data-nav="history" type="button" class="py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">ইতিহাস</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MODAL 1: Quick Entry Modal -->
+    <div id="entryModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 id="entryModalTitle" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">নতুন হিসাব লিখুন</h3>
+          <button data-close-modal="entryModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <form id="entryForm" class="flex flex-col gap-gutter-sm">
+          <input type="hidden" id="entryTypeInput" value="income">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">বিবরণ / কাস্টমারের নাম</span>
+            <input id="entryNoteInput" type="text" required placeholder="যেমন: হেলমেট বিক্রি বা ভিনাইল রোল কেনা" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+          </label>
+          <div id="entryFromWrap" hidden class="flex flex-col gap-gutter-xs">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">কোন ড্রয়ার / অ্যাকাউন্ট থেকে</span>
+              <select id="entryFromAccountInput" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+                <option value="drawer-1">১. মেইন ক্যাশ (সব কাজ ও মজুরি)</option>
+                <option value="drawer-2">২. চাবি ক্যাশ</option>
+                <option value="drawer-3">৩. জেরক্স ও পাসপোর্ট ছবি</option>
+                <option value="drawer-4">৪. হেলমেট ক্যাশ</option>
+                <option value="online-main">৫. অনলাইন ক্যাশ — মেইন/মজুরি</option>
+                <option value="online-key">৫. অনলাইন ক্যাশ — চাবি</option>
+                <option value="online-xerox">৫. অনলাইন ক্যাশ — জেরক্স ও ছবি</option>
+                <option value="online-helmet">৫. অনলাইন ক্যাশ — হেলমেট</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">টাকা (₹)</span>
+              <input id="entryAmountInput" type="number" min="1" required placeholder="৫০০" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span id="entryAccountLabel" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">মাধ্যম / ক্যাশ বক্স</span>
+              <select id="entryAccountInput" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+                <option value="drawer-1">১. মেইন ক্যাশ (সব কাজ ও মজুরি)</option>
+                <option value="drawer-2">২. চাবি ক্যাশ</option>
+                <option value="drawer-3">৩. জেরক্স ও পাসপোর্ট ছবি</option>
+                <option value="drawer-4">৪. হেলমেট ক্যাশ</option>
+                <option value="online-main">৫. অনলাইন ক্যাশ — মেইন/মজুরি</option>
+                <option value="online-key">৫. অনলাইন ক্যাশ — চাবি</option>
+                <option value="online-xerox">৫. অনলাইন ক্যাশ — জেরক্স ও ছবি</option>
+                <option value="online-helmet">৫. অনলাইন ক্যাশ — হেলমেট</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit" class="w-full py-gutter-sm px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">সেভ করুন</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL 2: Cash Tally Modal -->
+    <div id="tallyModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">৫ ড্রয়ার ক্যাশ মিলানো</h3>
+          <button data-close-modal="tallyModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div id="tallyList" class="flex flex-col gap-gutter-xs"></div>
+        <div class="p-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">সর্বমোট নগদ:</span>
+          <span id="tallyTotalDisplay" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums">₹14,850</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 3: Backup & Owner Options Modal -->
+    <div id="backupModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-sm max-h-[795px] overflow-y-auto" data-stitch-vh="max-h-[795px]===max-h-[90vh]">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">ব্যাকআপ ও নতুন মোবাইল সিঙ্ক</h3>
+            <span id="lastBackupTime" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">শেষ ব্যাকআপ: এখনো নেওয়া হয়নি</span>
+          </div>
+          <button data-close-modal="backupModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+
+        <div class="p-gutter-sm rounded bg-light-surface-variant border border-light-outline-variant">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">অ্যাপ আনইন্সটল করলে ফোনের লোকাল ডেটা মুছে যায়। তাই মাঝে মাঝে **WhatsApp / Drive-এ শেয়ার** বা **ক্লাউড সিঙ্ক** করে রাখলে নতুন মোবাইলে সব বিক্রি ও হিসাব ফিরে পাবেন।</p>
+        </div>
+
+        <button id="openOwnerCostBtn" type="button" class="w-full py-gutter-xs px-gutter-md rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg flex items-center justify-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-lg">মালিকের গোপন কেনা দাম ও লাভ দেখুন</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <button id="shareBackupBtn" type="button" class="py-gutter-sm px-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+            <span data-design-text-token="label-lg">WhatsApp/Drive</span>
+          </button>
+          <button id="copyBackupBtn" type="button" class="py-gutter-sm px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-lg">ব্যাকআপ কপি</span>
+          </button>
+        </div>
+
+        <!-- Cloud Sync Section -->
+        <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">অটো ক্লাউড সিঙ্ক লিংক (Firebase / Apps Script URL)</span>
+            <input id="cloudSyncUrlInput" type="url" placeholder="https://.../rocky-pos.json" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <button id="pushCloudBtn" type="button" class="py-gutter-xs px-gutter-sm rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_upload</span>
+              <span data-design-text-token="label-sm">ক্লাউডে সেভ</span>
+            </button>
+            <button id="pullCloudBtn" type="button" class="py-gutter-xs px-gutter-sm rounded bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-sm flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_download</span>
+              <span data-design-text-token="label-sm">ক্লাউড থেকে আনুন</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Restore from File or Text -->
+        <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">নতুন মোবাইলে ফাইল বা টেক্সট থেকে রিস্টোর করুন</span>
+            <input id="restoreFileInput" type="file" accept=".json,.txt" class="w-full text-label-sm font-label text-light-on-surface-variant">
+            <textarea id="restoreBackupInput" rows="2" placeholder="অথবা ব্যাকআপ টেক্সট পেস্ট করুন {&#34;drawers&#34;:...}" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md text-light-on-surface"></textarea>
+          </label>
+          <div class="flex items-center gap-gutter-xs">
+            <button id="restoreBackupBtn" type="button" class="flex-1 py-gutter-xs px-gutter-md rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">
+              <span data-design-text-token="label-lg">ব্যাকআপ রিস্টোর করুন</span>
+            </button>
+            <button id="resetDemoBtn" type="button" class="py-gutter-xs px-gutter-sm rounded bg-light-surface-container text-light-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">রিসেট</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 4: Owner Private Cost Price Modal -->
+    <div id="ownerCostModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">মালিকের গোপন কেনা দাম</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">কাস্টমারের সামনে এই তালিকা দেখা যায় না</span>
+          </div>
+          <button data-close-modal="ownerCostModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div id="ownerCostList" class="flex flex-col gap-gutter-xs"></div>
+      </div>
+    </div>
+
+    <!-- MODAL 5: Barcode Sticker Preview & Print Sheet -->
+    <div id="barcodeStickerModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">বারকোড স্টিকার</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">প্রিন্ট বা স্ক্রিনশট নিয়ে মালে লাগান</span>
+          </div>
+          <button data-close-modal="barcodeStickerModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div id="barcodeStickerArea" class="grid grid-cols-1 gap-gutter-sm"></div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="toggleAllStickersBtn" type="button" class="flex-1 py-gutter-xs px-gutter-sm rounded bg-light-surface-container text-light-on-surface font-label text-label-lg">
+            <span data-design-text-token="label-lg">সব আইটেমের শিট দেখুন</span>
+          </button>
+          <button id="copyBarcodeBtn" type="button" class="py-gutter-xs px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">কোড কপি</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 6: Barcode Scanner & Quick Sell -->
+    <div id="scanModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">বারকোড স্ক্যান করে বিক্রি</h3>
+          <button id="closeScanModalBtn" data-close-modal="scanModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+
+        <div class="p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+          <video id="scanVideo" hidden autoplay playsinline muted class="w-full rounded bg-light-inverse-surface aspect-video object-cover"></video>
+          <button id="startCameraBtn" type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg flex items-center justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg">ক্যামেরা দিয়ে স্ক্যান করুন</span>
+          </button>
+          <p id="scanStatusMsg" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ক্যামেরা চালু করুন অথবা নিচে USB স্ক্যানার / কোড লিখুন</p>
+        </div>
+
+        <form id="barcodeSellForm" class="flex items-center gap-gutter-xs">
+          <input id="scanCodeInput" type="text" required placeholder="বারকোড লিখুন (যেমন: RSG-1001)" class="flex-1 min-w-0 px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+          <button type="submit" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg shrink-0">
+            <span data-design-text-token="label-lg">-১ বিক্রি</span>
+          </button>
+        </form>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">দ্রুত টেস্ট / ট্যাপ করে বিক্রি:</span>
+          <div id="quickBarcodeChips" class="flex flex-wrap gap-gutter-xs"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 7: Edit / Delete Transaction Modal -->
+    <div id="editTxModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">লেনদেন এডিট / ডিলিট</h3>
+          <button data-close-modal="editTxModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <form id="editTxForm" class="flex flex-col gap-gutter-sm">
+          <input type="hidden" id="editTxId">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">বিবরণ</span>
+            <input id="editTxTitle" type="text" required class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">টাকা (₹)</span>
+              <input id="editTxAmount" type="number" min="1" required class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ধরন</span>
+              <select id="editTxType" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+                <option value="income">আয় / বিক্রি</option>
+                <option value="expense">খরচ / মাল</option>
+                <option value="transfer">ট্রান্সফার</option>
+              </select>
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">কোন ক্যাশ বক্স?</span>
+            <select id="editTxAccount" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+              <option value="drawer-1">১. মেইন ক্যাশ (সব কাজ ও মজুরি)</option>
+              <option value="drawer-2">২. চাবি ক্যাশ</option>
+              <option value="drawer-3">৩. জেরক্স ও পাসপোর্ট ছবি</option>
+              <option value="drawer-4">৪. হেলমেট ক্যাশ</option>
+              <option value="online-main">৫. অনলাইন ক্যাশ (মেইন/মজুরি)</option>
+              <option value="online-key">৫. অনলাইন ক্যাশ (চাবি)</option>
+              <option value="online-xerox">৫. অনলাইন ক্যাশ (জেরক্স ও ছবি)</option>
+              <option value="online-helmet">৫. অনলাইন ক্যাশ (হেলমেট)</option>
+            </select>
+          </label>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button id="deleteTxBtn" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-error-container text-light-on-error-container font-label text-label-lg">
+              <span data-design-text-token="label-lg">ডিলিট করুন</span>
+            </button>
+            <button type="submit" class="flex-1 py-gutter-sm px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">আপডেট করুন</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL 8: Stock Purchase / Stock-In Modal -->
+    <div id="purchaseModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">মাল কেনা / স্টক ইন</h3>
+          <button data-close-modal="purchaseModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <form id="purchaseForm" class="flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">কোন মাল কিনলেন?</span>
+            <select id="purchaseItemSelect" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface"></select>
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">পরিমাণ (টি)</span>
+              <input id="purchaseQty" type="number" min="1" value="5" required class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">প্রতি পিস কেনা দাম (₹)</span>
+              <input id="purchaseCost" type="number" min="1" required class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">কোন ক্যাশ বক্স থেকে টাকা দিলেন?</span>
+            <select id="purchaseAccount" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface">
+              <option value="drawer-1">১. মেইন ক্যাশ (সব কাজ ও মজুরি)</option>
+              <option value="drawer-2">২. চাবি ক্যাশ</option>
+              <option value="drawer-3">৩. জেরক্স ও পাসপোর্ট ছবি</option>
+              <option value="drawer-4">৪. হেলমেট ক্যাশ</option>
+              <option value="online-main">৫. অনলাইন ক্যাশ — মেইন/মজুরি</option>
+              <option value="online-key">৫. অনলাইন ক্যাশ — চাবি</option>
+              <option value="online-xerox">৫. অনলাইন ক্যাশ — জেরক্স ও ছবি</option>
+              <option value="online-helmet">৫. অনলাইন ক্যাশ — হেলমেট</option>
+            </select>
+          </label>
+          <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">মোট কেনা খরচ:</span>
+            <span id="purchaseTotalText" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-error">₹0</span>
+          </div>
+          <button type="submit" class="w-full py-gutter-sm px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">স্টক যোগ ও খরচ সেভ করুন</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL 9: Customer Cash Memo / Invoice Preview Modal -->
+    <div id="invoiceModal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">রকি স্টিকার ঘর — ক্যাশ মেমো</h3>
+            <span id="invoiceMeta" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">MEMO-0000</span>
+          </div>
+          <button data-close-modal="invoiceModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs rounded bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div id="invoiceItemsList" class="flex flex-col gap-gutter-xs"></div>
+        <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">মোট বিল:</span>
+            <span id="invoiceGross" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">₹0</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ডিসকাউন্ট / ছাড়:</span>
+            <span id="invoiceDiscount" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-error">₹0</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">নেট জমা (<span id="invoiceAccount"></span>):</span>
+            <span id="invoiceNet" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-secondary">₹0</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="copyInvoiceBtn" type="button" class="flex-1 py-gutter-sm px-gutter-md rounded bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-lg">মেমো কপি করুন</span>
+          </button>
+          <button data-close-modal="invoiceModal" type="button" class="py-gutter-sm px-gutter-md rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">
+            <span data-design-text-token="label-lg">ঠিক আছে</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Low Stock Modal -->
+    <div id="lowStockModal" role="dialog" aria-modal="true" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/75 flex items-center justify-center p-gutter-md">
+      <div class="w-full max-w-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md max-h-[751px] overflow-y-auto" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">কম স্টক অ্যালার্ট (৫ বা কম)</h2>
+          <button data-close-modal="lowStockModal" type="button" aria-label="বন্ধ করুন" class="p-gutter-xs text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="lowStockList" class="flex flex-col gap-gutter-xs"></div>
+        <button data-close-modal="lowStockModal" type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg">
+          <span data-design-text-token="label-lg">বন্ধ করুন</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toastBanner" role="status" hidden class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-gutter-md py-gutter-sm rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg">
+      <span id="toastText" data-design-text-token="label-lg"></span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'rocky_sticker_pos_v2';
+      const ONLINE_PART_LABELS = {
+        main: 'মেইন/মজুরি',
+        key: 'চাবি',
+        xerox: 'জেরক্স ও ছবি',
+        helmet: 'হেলমেট'
+      };
+      const defaultState = {
+        drawers: [
+          { id: 'drawer-1', name: '১. মেইন ক্যাশ (সব কাজ ও মজুরি)', balance: 5400 },
+          { id: 'drawer-2', name: '২. চাবি ক্যাশ', balance: 1850 },
+          { id: 'drawer-3', name: '৩. জেরক্স ও পাসপোর্ট ছবি', balance: 2100 },
+          { id: 'drawer-4', name: '৪. হেলমেট ক্যাশ', balance: 3500 }
+        ],
+        onlineParts: {
+          main: 3220,
+          key: 1400,
+          xerox: 1300,
+          helmet: 2500
+        },
+        upiBalance: 8420,
+        todayIncome: 2450,
+        todayExpense: 650,
+        items: [
+          { id: '1', barcode: 'RSG-1001', name: 'ম্যাট ব্ল্যাক ফুল হেলমেট', price: 1250, costPrice: 920, qty: 8 },
+          { id: '2', barcode: 'RSG-1002', name: 'রয়্যাল এনফিল্ড ট্যাঙ্ক স্টিকার', price: 180, costPrice: 95, qty: 15 },
+          { id: '3', barcode: 'RSG-1003', name: 'ব্যাক নম্বর প্লেট ৩ডি স্টিকার', price: 120, costPrice: 60, qty: 3 },
+          { id: '4', barcode: 'RSG-1004', name: 'এলইডি ইন্ডিকেটর পেয়ার', price: 350, costPrice: 210, qty: 0 },
+          { id: '5', barcode: 'RSG-1005', name: 'কার্বন ফাইবার বডি র‍্যাপ (১ ফিট)', price: 240, costPrice: 140, qty: 12 },
+          { id: '6', barcode: 'RSG-1006', name: 'হেলমেট ভাইজর রেইনবো', price: 450, costPrice: 290, qty: 5 }
+        ],
+        dues: [
+          { id: 'd1', customer: 'রাহুল বাইক গ্যারেজ', note: 'ট্যাঙ্ক স্টিকার ও লাইট', amount: 1450, type: 'due' },
+          { id: 'd2', customer: 'সঞ্জয় দা (হেলমেট)', note: 'বাকি পাওনা', amount: 1250, type: 'due' },
+          { id: 'd3', customer: 'অমিত পাল', note: 'কাজের অগ্রিম জমা', amount: 500, type: 'advance' }
+        ],
+        transactions: [
+          { id: 't1', type: 'income', title: 'ম্যাট ব্ল্যাক ফুল হেলমেট বিক্রি', account: '৪. হেলমেট ক্যাশ', amount: 1250, time: '১০:৩০ AM' },
+          { id: 't2', type: 'expense', title: 'পাসপোর্ট ছবি পেপার কেনা', account: '৩. জেরক্স ও পাসপোর্ট ছবি', amount: 650, time: '১১:১৫ AM' },
+          { id: 't3', type: 'income', title: 'ট্যাঙ্ক স্টিকার ও মজুরি', account: '৫. অনলাইন ক্যাশ (মেইন/মজুরি)', amount: 1200, time: '০১:১০ PM' }
+        ]
+      };
+
+      function loadState() {
+        const base = JSON.parse(JSON.stringify(defaultState));
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              const merged = Object.assign({}, base, parsed);
+              if (!Array.isArray(merged.drawers) || !merged.drawers.length) merged.drawers = base.drawers;
+              if (!merged.onlineParts || typeof merged.onlineParts !== 'object') merged.onlineParts = base.onlineParts;
+              if (!Array.isArray(merged.items)) merged.items = base.items;
+              if (!Array.isArray(merged.dues)) merged.dues = base.dues;
+              if (!Array.isArray(merged.transactions)) merged.transactions = base.transactions;
+              merged.todayIncome = Number(merged.todayIncome) || 0;
+              merged.todayExpense = Number(merged.todayExpense) || 0;
+              merged.items.forEach((it, idx) => {
+                if (!it.barcode) it.barcode = 'RSG-' + (1001 + idx);
+              });
+              return merged;
+            }
+          }
+        } catch (e) {}
+        return base;
+      }
+
+      function mirrorToIndexedDB(data) {
+        try {
+          if (!window.indexedDB) return;
+          const req = window.indexedDB.open('rocky_sticker_pos_db', 1);
+          req.onupgradeneeded = () => {
+            if (!req.result.objectStoreNames.contains('kv')) req.result.createObjectStore('kv');
+          };
+          req.onsuccess = () => {
+            const db = req.result;
+            const tx = db.transaction('kv', 'readwrite');
+            tx.objectStore('kv').put(data, STORAGE_KEY);
+          };
+        } catch (e) {}
+      }
+
+      function saveState() {
+        const serialized = JSON.stringify(state);
+        try {
+          localStorage.setItem(STORAGE_KEY, serialized);
+        } catch (e) {}
+        mirrorToIndexedDB(serialized);
+      }
+
+      try {
+        if (navigator.storage && navigator.storage.persist) {
+          navigator.storage.persist();
+        }
+      } catch (e) {}
+
+      let state = loadState();
+      let currentView = 'dashboard';
+      let posTab = 'sell';
+      let histFilter = 'all';
+      let expandedItemId = null;
+
+      const toastBanner = document.getElementById('toastBanner');
+      const toastText = document.getElementById('toastText');
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toastBanner.hidden = false;
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => { toastBanner.hidden = true; }, 2200);
+      }
+
+      function fmt(n) {
+        return '₹' + Number(n).toLocaleString('en-IN');
+      }
+
+      function switchView(view) {
+        currentView = view;
+        ['dashboard', 'pos', 'stock', 'due', 'history'].forEach((v) => {
+          document.getElementById('view-' + v).hidden = v !== view;
+        });
+        document.querySelectorAll('[data-nav]').forEach((btn) => {
+          const active = btn.getAttribute('data-nav') === view;
+          btn.className = active
+            ? 'py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-primary'
+            : 'py-gutter-sm flex flex-col items-center gap-gutter-xs text-light-on-surface-variant';
+        });
+      }
+
+      document.querySelectorAll('[data-nav]').forEach((btn) => {
+        btn.addEventListener('click', () => switchView(btn.getAttribute('data-nav')));
+      });
+      document.getElementById('dashDueCardBtn').addEventListener('click', () => switchView('due'));
+      document.getElementById('seeAllHistoryBtn').addEventListener('click', () => switchView('history'));
+
+      function openModal(id) {
+        if (id === 'tallyModal') renderTally();
+        if (id === 'ownerCostModal') renderOwnerCosts();
+        document.getElementById(id).hidden = false;
+      }
+
+      function closeModal(id) {
+        document.getElementById(id).hidden = true;
+      }
+
+      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => closeModal(btn.getAttribute('data-close-modal')));
+      });
+
+      document.getElementById('openBackupBtn').addEventListener('click', () => openModal('backupModal'));
+      document.getElementById('openTallyBtn').addEventListener('click', () => openModal('tallyModal'));
+      document.getElementById('openOwnerCostBtn').addEventListener('click', () => {
+        closeModal('backupModal');
+        openModal('ownerCostModal');
+      });
+
+      document.querySelectorAll('[data-entry-type]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const type = btn.getAttribute('data-entry-type');
+          document.getElementById('entryTypeInput').value = type;
+          const isTransfer = type === 'transfer';
+          document.getElementById('entryFromWrap').hidden = !isTransfer;
+          document.getElementById('entryAccountLabel').textContent = isTransfer ? 'কোন ড্রয়ার / অ্যাকাউন্টে' : 'মাধ্যম / ড্রয়ার';
+          const titles = {
+            income: 'নতুন আয় / বিক্রি লিখুন',
+            expense: 'খরচ / মাল কেনা লিখুন',
+            transfer: 'ক্যাশ ট্রান্সফার লিখুন',
+            advance: 'বাকি বা অগ্রিম লিখুন'
+          };
+          document.getElementById('entryModalTitle').textContent = titles[type] || 'নতুন হিসাব';
+          openModal('entryModal');
+        });
+      });
+
+      function ensureOnlineParts() {
+        if (!state.onlineParts || typeof state.onlineParts !== 'object') {
+          state.onlineParts = { main: state.upiBalance || 0, key: 0, xerox: 0, helmet: 0 };
+        }
+        return state.onlineParts;
+      }
+
+      function getOnlineTotal() {
+        const parts = ensureOnlineParts();
+        return Object.values(parts).reduce((s, v) => s + Number(v || 0), 0);
+      }
+
+      function getAccLabel(acc) {
+        if (acc.startsWith('drawer-')) {
+          const dr = state.drawers.find((d) => d.id === acc);
+          return dr ? dr.name : 'ক্যাশ বক্স';
+        }
+        if (acc.startsWith('online-')) {
+          const part = acc.replace('online-', '');
+          return `৫. অনলাইন ক্যাশ (${ONLINE_PART_LABELS[part] || 'অন্যান্য'})`;
+        }
+        return '৫. অনলাইন ক্যাশ';
+      }
+
+      function adjustAcc(acc, delta) {
+        if (acc.startsWith('drawer-')) {
+          const dr = state.drawers.find((d) => d.id === acc);
+          if (dr) dr.balance = Math.max(0, dr.balance + delta);
+        } else {
+          const parts = ensureOnlineParts();
+          const part = acc.startsWith('online-') ? acc.replace('online-', '') : 'main';
+          const key = Object.prototype.hasOwnProperty.call(parts, part) ? part : 'main';
+          parts[key] = Math.max(0, Number(parts[key] || 0) + delta);
+          state.upiBalance = getOnlineTotal();
+        }
+      }
+
+      document.getElementById('entryForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const type = document.getElementById('entryTypeInput').value;
+        const note = document.getElementById('entryNoteInput').value.trim();
+        const amount = Number(document.getElementById('entryAmountInput').value);
+        const acc = document.getElementById('entryAccountInput').value;
+        const fromAcc = document.getElementById('entryFromAccountInput').value;
+        if (!note || amount <= 0) return;
+
+        let accLabel = getAccLabel(acc);
+        if (type === 'transfer') {
+          if (fromAcc === acc) {
+            showToast('দুটি আলাদা ড্রয়ার বা মাধ্যম বাছুন');
+            return;
+          }
+          adjustAcc(fromAcc, -amount);
+          adjustAcc(acc, amount);
+          accLabel = `${getAccLabel(fromAcc)} → ${accLabel}`;
+        } else if (type === 'income') {
+          adjustAcc(acc, amount);
+          state.todayIncome += amount;
+        } else if (type === 'expense') {
+          adjustAcc(acc, -amount);
+          state.todayExpense += amount;
+        } else if (type === 'advance') {
+          adjustAcc(acc, amount);
+          state.dues.unshift({ id: 'd' + Date.now(), customer: note, note: 'বাকি / অগ্রিম', amount, type: 'due' });
+        }
+
+        state.transactions.unshift({
+          id: 't' + Date.now(),
+          type: type === 'advance' ? 'income' : type,
+          title: note,
+          account: accLabel,
+          amount,
+          time: 'এখনই'
+        });
+
+        saveState();
+        e.target.reset();
+        closeModal('entryModal');
+        showToast('হিসাব সেভ হয়েছে');
+        renderAll();
+      });
+
+      const stockTabPurchaseBtn = document.getElementById('stockTabPurchaseBtn');
+      if (stockTabPurchaseBtn) {
+        stockTabPurchaseBtn.addEventListener('click', () => {
+          document.getElementById('openPurchaseBtn')?.click();
+        });
+      }
+
+      function setPayTarget(val) {
+        const sel = document.getElementById('posPayTarget');
+        const onlineRow = document.getElementById('posOnlinePartRow');
+        if (!sel) return;
+        sel.value = val;
+        const isOnline = String(val).startsWith('online-');
+        if (onlineRow) onlineRow.hidden = !isOnline;
+
+        document.querySelectorAll('[data-pay-box]').forEach((btn) => {
+          const box = btn.getAttribute('data-pay-box');
+          const active = isOnline ? box === 'online' : box === val;
+          const spanClass = box === 'online' ? 'col-span-2 ' : '';
+          btn.className = active
+            ? `${spanClass}py-gutter-xs px-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm text-center`
+            : `${spanClass}py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center`;
+        });
+
+        document.querySelectorAll('[data-online-part]').forEach((btn) => {
+          const active = btn.getAttribute('data-online-part') === val;
+          btn.className = active
+            ? 'py-gutter-xs px-gutter-xs rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm text-center'
+            : 'py-gutter-xs px-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm text-center';
+        });
+      }
+
+      document.querySelectorAll('[data-pay-box]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const box = btn.getAttribute('data-pay-box');
+          if (box === 'online') {
+            const cur = document.getElementById('posPayTarget')?.value || '';
+            setPayTarget(cur.startsWith('online-') ? cur : 'online-main');
+          } else {
+            setPayTarget(box);
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-online-part]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          setPayTarget(btn.getAttribute('data-online-part'));
+        });
+      });
+
+      document.querySelectorAll('[data-quick-svc]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const svcName = btn.getAttribute('data-quick-svc') || '';
+          const svcBox = btn.getAttribute('data-quick-box') || 'drawer-1';
+          const nameInput = document.getElementById('quickSvcName');
+          const priceInput = document.getElementById('quickSvcPrice');
+          if (nameInput) nameInput.value = svcName;
+          setPayTarget(svcBox);
+          if (priceInput) priceInput.focus();
+        });
+      });
+
+      const addQuickSvcBtn = document.getElementById('addQuickSvcBtn');
+      if (addQuickSvcBtn) {
+        addQuickSvcBtn.addEventListener('click', () => {
+          const nameInput = document.getElementById('quickSvcName');
+          const priceInput = document.getElementById('quickSvcPrice');
+          const name = (nameInput?.value || '').trim();
+          const price = Number(priceInput?.value || 0);
+          if (!name || price <= 0) {
+            showToast('কাজের নাম ও টাকা লিখুন');
+            return;
+          }
+          cart.push({ id: 'svc-' + Date.now(), isService: true, name, price, qty: 1 });
+          if (nameInput) nameInput.value = '';
+          if (priceInput) priceInput.value = '';
+          renderCart();
+          showToast(`${name} (${fmt(price)}) বিলে যোগ হয়েছে`);
+        });
+      }
+
+      document.getElementById('searchInput').addEventListener('input', renderPOS);
+
+      document.getElementById('addItemForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('itemName').value.trim();
+        const customCode = document.getElementById('itemBarcode').value.trim().toUpperCase();
+        const price = Number(document.getElementById('itemPrice').value);
+        const costPrice = Number(document.getElementById('itemCostPrice').value) || 0;
+        const qty = Number(document.getElementById('itemQty').value);
+        if (!name || price <= 0 || qty < 0) return;
+        const barcode = customCode || ('RSG-' + (1001 + state.items.length));
+        state.items.unshift({ id: String(Date.now()), barcode, name, price, costPrice, qty });
+        saveState();
+        e.target.reset();
+        switchView('pos');
+        showToast(`${name} (${barcode}) স্টকে যোগ হয়েছে`);
+        renderAll();
+      });
+
+      let activeStickerItemId = null;
+      let showAllStickers = false;
+      let cameraStream = null;
+      let scanInterval = null;
+
+      function buildBarcodeSvg(code) {
+        let bars = '';
+        let x = 6;
+        const str = String(code || 'RSG-1001');
+        for (let i = 0; i < str.length; i++) {
+          const ch = str.charCodeAt(i);
+          for (let b = 0; b < 4; b++) {
+            const w = ((ch >> b) & 1) ? 3 : 1.5;
+            bars += `<rect x="${x}" y="4" width="${w}" height="38" fill="#1C1C19" />`;
+            x += w + (((ch >> (b + 1)) & 1) ? 2.5 : 1.5);
+          }
+        }
+        return `<svg viewBox="0 0 ${Math.max(120, Math.ceil(x + 6))} 46" class="w-full h-12" aria-hidden="true">${bars}</svg>`;
+      }
+
+      function renderStickers() {
+        const area = document.getElementById('barcodeStickerArea');
+        area.innerHTML = '';
+        const list = showAllStickers
+          ? state.items
+          : state.items.filter((it) => it.id === activeStickerItemId);
+        area.className = showAllStickers
+          ? 'grid grid-cols-2 gap-gutter-sm'
+          : 'grid grid-cols-1 gap-gutter-sm';
+        list.forEach((it) => {
+          const box = document.createElement('div');
+          box.className = 'p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-xs';
+          box.innerHTML = `
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">রকি স্টিকার ঘর</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${it.name}</span>
+            <div class="w-full max-w-[180px]">${buildBarcodeSvg(it.barcode)}</div>
+            <div class="flex items-center justify-between w-full px-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">${it.barcode}</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">${fmt(it.price)}</span>
+            </div>
+          `;
+          area.appendChild(box);
+        });
+        document.getElementById('toggleAllStickersBtn').querySelector('span').textContent = showAllStickers ? 'শুধু এই আইটেম দেখুন' : 'সব আইটেমের শিট দেখুন';
+      }
+
+      function openStickerModal(itemId) {
+        activeStickerItemId = itemId;
+        showAllStickers = false;
+        renderStickers();
+        openModal('barcodeStickerModal');
+      }
+
+      document.getElementById('toggleAllStickersBtn').addEventListener('click', () => {
+        showAllStickers = !showAllStickers;
+        renderStickers();
+      });
+
+      document.getElementById('copyBarcodeBtn').addEventListener('click', () => {
+        const it = state.items.find((x) => x.id === activeStickerItemId);
+        if (it) {
+          try { navigator.clipboard.writeText(it.barcode); } catch (e) {}
+          showToast(`${it.barcode} কপি হয়েছে`);
+        }
+      });
+
+      function stopCamera() {
+        if (scanInterval) {
+          clearInterval(scanInterval);
+          scanInterval = null;
+        }
+        if (cameraStream) {
+          cameraStream.getTracks().forEach((t) => t.stop());
+          cameraStream = null;
+        }
+        const vid = document.getElementById('scanVideo');
+        if (vid) {
+          vid.srcObject = null;
+          vid.hidden = true;
+        }
+      }
+
+      let cart = [];
+
+      function renderCart() {
+        const panel = document.getElementById('posCartPanel');
+        const itemsEl = document.getElementById('posCartItems');
+        const countEl = document.getElementById('cartCountBadge');
+        const grossEl = document.getElementById('cartGrossTotal');
+        const discEl = document.getElementById('cartDiscountDisplay');
+        const netEl = document.getElementById('cartNetTotal');
+        if (!panel || !itemsEl) return;
+
+        panel.hidden = false;
+        itemsEl.innerHTML = '';
+
+        if (!cart.length) {
+          itemsEl.innerHTML = '<p data-design-text-token="body-md" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface-variant font-body text-body-md text-center">বিল খালি আছে — নিচের পণ্য বা উপরের দ্রুত কাজ (+ চাবি / জেরক্স / মজুরি) থেকে যোগ করুন</p>';
+          if (countEl) countEl.textContent = '0টি';
+          if (grossEl) grossEl.textContent = fmt(0);
+          if (discEl) discEl.textContent = fmt(0);
+          if (netEl) netEl.textContent = fmt(0);
+          return;
+        }
+
+        let gross = 0;
+        let totalQty = 0;
+        cart.forEach((entry) => {
+          const item = entry.isService ? entry : state.items.find((it) => it.id === entry.id);
+          if (!item) return;
+          const lineTotal = item.price * entry.qty;
+          gross += lineTotal;
+          totalQty += entry.qty;
+
+          const row = document.createElement('div');
+          row.className = 'p-gutter-xs px-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-xs';
+          row.innerHTML = `
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface truncate">${item.name}</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">${fmt(item.price)} × ${entry.qty} = ${fmt(lineTotal)}</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button data-cart-minus type="button" aria-label="কমান" class="w-7 h-7 rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface flex items-center justify-center">-</button>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums w-6 text-center">${entry.qty}</span>
+              <button data-cart-plus type="button" aria-label="বাড়ান" class="w-7 h-7 rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface flex items-center justify-center">+</button>
+              <button data-cart-remove type="button" aria-label="বাদ দিন" class="p-gutter-xs text-light-error">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+            </div>
+          `;
+          row.querySelector('[data-cart-minus]').addEventListener('click', () => {
+            if (entry.qty > 1) {
+              entry.qty -= 1;
+            } else {
+              cart = cart.filter((c) => c.id !== entry.id);
+            }
+            renderCart();
+            renderPOS();
+          });
+          row.querySelector('[data-cart-plus]').addEventListener('click', () => {
+            if (entry.isService || entry.qty < item.qty) {
+              entry.qty += 1;
+              renderCart();
+              renderPOS();
+            } else {
+              showToast('স্টকে আর মাল নেই');
+            }
+          });
+          row.querySelector('[data-cart-remove]').addEventListener('click', () => {
+            cart = cart.filter((c) => c.id !== entry.id);
+            renderCart();
+            renderPOS();
+          });
+          itemsEl.appendChild(row);
+        });
+
+        const rawDiscount = posDiscountInput ? (Number(posDiscountInput.value) || 0) : 0;
+        const discount = Math.min(gross, Math.max(0, rawDiscount));
+        const net = Math.max(0, gross - discount);
+
+        countEl.textContent = `${totalQty}টি`;
+        grossEl.textContent = fmt(gross);
+        discEl.textContent = fmt(discount);
+        netEl.textContent = fmt(net);
+      }
+
+      function addToCart(item) {
+        if (!item || item.qty <= 0) {
+          showToast('এই আইটেমের স্টক শেষ');
+          return;
+        }
+        const existing = cart.find((c) => c.id === item.id);
+        if (existing) {
+          if (existing.qty >= item.qty) {
+            showToast('স্টকের সব মাল বিলে যোগ হয়েছে');
+            return;
+          }
+          existing.qty += 1;
+        } else {
+          cart.push({ id: item.id, qty: 1 });
+        }
+        renderCart();
+        renderPOS();
+        showToast(`${item.name} বিলে যোগ হয়েছে`);
+      }
+
+      const clearCartBtn = document.getElementById('clearCartBtn');
+      if (clearCartBtn) {
+        clearCartBtn.addEventListener('click', () => {
+          cart = [];
+          renderCart();
+          renderPOS();
+        });
+      }
+
+      let lastInvoiceText = '';
+
+      function showInvoiceModal(lines, gross, discount, net, accName) {
+        const metaEl = document.getElementById('invoiceMeta');
+        const listEl = document.getElementById('invoiceItemsList');
+        const grossEl = document.getElementById('invoiceGross');
+        const discEl = document.getElementById('invoiceDiscount');
+        const netEl = document.getElementById('invoiceNet');
+        const accEl = document.getElementById('invoiceAccount');
+        if (!listEl) return;
+
+        const memoId = 'MEMO-' + String(Date.now()).slice(-4);
+        const nowStr = new Date().toLocaleTimeString('bn-BD', { hour: '2-digit', minute: '2-digit' });
+        if (metaEl) metaEl.textContent = `${memoId} · ${nowStr}`;
+        listEl.innerHTML = '';
+
+        const copyLines = ['রকি স্টিকার ঘর — ক্যাশ মেমো', `নং: ${memoId} | সময়: ${nowStr}`, '---'];
+        lines.forEach((ln) => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-surface-container';
+          row.innerHTML = `
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${ln.name} (${ln.qty} × ${fmt(ln.price)})</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">${fmt(ln.total)}</span>
+          `;
+          listEl.appendChild(row);
+          copyLines.push(`${ln.name} (${ln.qty}টি) = ${fmt(ln.total)}`);
+        });
+        copyLines.push('---', `মোট: ${fmt(gross)}`, `ছাড়: ${fmt(discount)}`, `নেট জমা (${accName}): ${fmt(net)}`);
+        lastInvoiceText = copyLines.join('\n');
+
+        if (grossEl) grossEl.textContent = fmt(gross);
+        if (discEl) discEl.textContent = fmt(discount);
+        if (netEl) netEl.textContent = fmt(net);
+        if (accEl) accEl.textContent = accName;
+        openModal('invoiceModal');
+      }
+
+      const copyInvoiceBtn = document.getElementById('copyInvoiceBtn');
+      if (copyInvoiceBtn) {
+        copyInvoiceBtn.addEventListener('click', () => {
+          if (!lastInvoiceText) return;
+          try { navigator.clipboard.writeText(lastInvoiceText); } catch (e) {}
+          showToast('ক্যাশ মেমো কপি হয়েছে');
+        });
+      }
+
+      function updatePurchaseTotal() {
+        const q = Number(document.getElementById('purchaseQty')?.value || 0);
+        const c = Number(document.getElementById('purchaseCost')?.value || 0);
+        const el = document.getElementById('purchaseTotalText');
+        if (el) el.textContent = fmt(Math.max(0, q * c));
+      }
+
+      const openPurchaseBtn = document.getElementById('openPurchaseBtn');
+      if (openPurchaseBtn) {
+        openPurchaseBtn.addEventListener('click', () => {
+          const sel = document.getElementById('purchaseItemSelect');
+          if (!sel) return;
+          sel.innerHTML = '';
+          state.items.forEach((it) => {
+            const opt = document.createElement('option');
+            opt.value = it.id;
+            opt.textContent = `${it.name} (স্টক: ${it.qty})`;
+            sel.appendChild(opt);
+          });
+          const first = state.items[0];
+          if (first) document.getElementById('purchaseCost').value = String(first.costPrice || first.price || 0);
+          updatePurchaseTotal();
+          openModal('purchaseModal');
+        });
+      }
+
+      const purchaseItemSelect = document.getElementById('purchaseItemSelect');
+      if (purchaseItemSelect) {
+        purchaseItemSelect.addEventListener('change', () => {
+          const it = state.items.find((x) => x.id === purchaseItemSelect.value);
+          if (it) {
+            document.getElementById('purchaseCost').value = String(it.costPrice || it.price || 0);
+            updatePurchaseTotal();
+          }
+        });
+      }
+      document.getElementById('purchaseQty')?.addEventListener('input', updatePurchaseTotal);
+      document.getElementById('purchaseCost')?.addEventListener('input', updatePurchaseTotal);
+
+      const purchaseForm = document.getElementById('purchaseForm');
+      if (purchaseForm) {
+        purchaseForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const itemId = document.getElementById('purchaseItemSelect').value;
+          const qty = Number(document.getElementById('purchaseQty').value || 0);
+          const unitCost = Number(document.getElementById('purchaseCost').value || 0);
+          const acc = document.getElementById('purchaseAccount').value;
+          const item = state.items.find((x) => x.id === itemId);
+          if (!item || qty <= 0 || unitCost <= 0) return;
+
+          const total = qty * unitCost;
+          item.qty += qty;
+          item.costPrice = unitCost;
+          state.todayExpense += total;
+          adjustAcc(acc, -total);
+          const accName = getAccLabel(acc);
+
+          state.transactions.unshift({
+            id: 't' + Date.now(),
+            type: 'expense',
+            title: `${item.name} (${qty}টি মাল কেনা)`,
+            account: accName,
+            amount: total,
+            time: 'এখনই'
+          });
+
+          saveState();
+          closeModal('purchaseModal');
+          renderAll();
+          showToast(`${item.name}-এর ${qty}টি স্টক যোগ ও ${fmt(total)} খরচ সেভ হয়েছে`);
+        });
+      }
+
+      const checkoutCartBtn = document.getElementById('checkoutCartBtn');
+      if (checkoutCartBtn) {
+        checkoutCartBtn.addEventListener('click', () => {
+          if (!cart.length) {
+            showToast('বিলে আগে কোনো মাল বা কাজ যোগ করুন');
+            return;
+          }
+          let gross = 0;
+          const summaryParts = [];
+          const invoiceLines = [];
+          cart.forEach((entry) => {
+            if (entry.isService) {
+              const lineTotal = entry.price * entry.qty;
+              gross += lineTotal;
+              summaryParts.push(`${entry.name} (${entry.qty}টি)`);
+              invoiceLines.push({ name: entry.name, qty: entry.qty, price: entry.price, total: lineTotal });
+              return;
+            }
+            const item = state.items.find((it) => it.id === entry.id);
+            if (!item || item.qty < entry.qty) return;
+            const lineTotal = item.price * entry.qty;
+            gross += lineTotal;
+            item.qty -= entry.qty;
+            summaryParts.push(`${item.name} (${entry.qty}টি)`);
+            invoiceLines.push({ name: item.name, qty: entry.qty, price: item.price, total: lineTotal });
+          });
+          if (!summaryParts.length) return;
+
+          const rawDiscount = posDiscountInput ? (Number(posDiscountInput.value) || 0) : 0;
+          const discount = Math.min(gross, Math.max(0, rawDiscount));
+          const finalAmount = Math.max(0, gross - discount);
+          const target = document.getElementById('posPayTarget').value;
+          const accName = getAccLabel(target);
+
+          state.todayIncome += finalAmount;
+          adjustAcc(target, finalAmount);
+
+          const baseTitle = summaryParts.join(', ');
+          state.transactions.unshift({
+            id: 't' + Date.now(),
+            type: 'income',
+            title: discount > 0 ? `${baseTitle} বিক্রি (ছাড় ${fmt(discount)})` : `${baseTitle} বিক্রি`,
+            account: accName,
+            amount: finalAmount,
+            time: 'এখনই'
+          });
+
+          cart = [];
+          if (posDiscountInput) posDiscountInput.value = '0';
+          saveState();
+          renderCart();
+          renderAll();
+          showToast(`${accName}-এ ${fmt(finalAmount)} জমা হয়েছে`);
+          showInvoiceModal(invoiceLines, gross, discount, finalAmount, accName);
+        });
+      }
+
+      const discMinusBtn = document.getElementById('discMinusBtn');
+      const discPlusBtn = document.getElementById('discPlusBtn');
+      const posDiscountInput = document.getElementById('posDiscountInput');
+      if (discMinusBtn && posDiscountInput) {
+        discMinusBtn.addEventListener('click', () => {
+          posDiscountInput.value = String(Math.max(0, (Number(posDiscountInput.value) || 0) - 10));
+          renderCart();
+        });
+      }
+      if (discPlusBtn && posDiscountInput) {
+        discPlusBtn.addEventListener('click', () => {
+          posDiscountInput.value = String((Number(posDiscountInput.value) || 0) + 10);
+          renderCart();
+        });
+      }
+      if (posDiscountInput) {
+        posDiscountInput.addEventListener('input', renderCart);
+      }
+
+      function sellItem(item) {
+        if (!item || item.qty <= 0) {
+          showToast('এই আইটেমের স্টক শেষ');
+          return false;
+        }
+        const rawDiscount = posDiscountInput ? (Number(posDiscountInput.value) || 0) : 0;
+        const discount = Math.min(item.price, Math.max(0, rawDiscount));
+        const finalAmount = Math.max(0, item.price - discount);
+
+        item.qty -= 1;
+        state.todayIncome += finalAmount;
+
+        const target = document.getElementById('posPayTarget').value;
+        adjustAcc(target, finalAmount);
+        const accName = getAccLabel(target);
+
+        state.transactions.unshift({
+          id: 't' + Date.now(),
+          type: 'income',
+          title: discount > 0 ? `${item.name} (-১ বিক্রি, ডিসকাউন্ট ${fmt(discount)})` : `${item.name} (-১ বিক্রি)`,
+          account: accName,
+          amount: finalAmount,
+          time: 'এখনই'
+        });
+
+        if (posDiscountInput) posDiscountInput.value = '0';
+        saveState();
+        showToast(discount > 0 ? `${item.name} বিক্রি (ছাড় ${fmt(discount)}, জমা ${fmt(finalAmount)})` : `${item.name} বিক্রি (${fmt(finalAmount)} জমা)`);
+        renderAll();
+        return true;
+      }
+
+      function handleScannedCode(code) {
+        const clean = String(code || '').trim().toLowerCase();
+        if (!clean) return;
+        const found = state.items.find((it) => (it.barcode || '').toLowerCase() === clean);
+        if (!found) {
+          showToast(`বারকোড "${code}" পাওয়া যায়নি`);
+          return;
+        }
+        if (sellItem(found)) {
+          document.getElementById('scanCodeInput').value = '';
+          stopCamera();
+          closeModal('scanModal');
+        }
+      }
+
+      function openScanModal() {
+        const chips = document.getElementById('quickBarcodeChips');
+        chips.innerHTML = '';
+        state.items.filter((it) => it.qty > 0).slice(0, 4).forEach((it) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant font-mono text-mono-md text-light-on-surface';
+          btn.textContent = it.barcode;
+          btn.addEventListener('click', () => handleScannedCode(it.barcode));
+          chips.appendChild(btn);
+        });
+        document.getElementById('scanStatusMsg').textContent = 'ক্যামেরা চালু করুন অথবা নিচে USB স্ক্যানার / কোড লিখুন';
+        openModal('scanModal');
+        setTimeout(() => document.getElementById('scanCodeInput').focus(), 50);
+      }
+
+      document.getElementById('openScanBtn').addEventListener('click', openScanModal);
+      document.getElementById('closeScanModalBtn').addEventListener('click', stopCamera);
+      document.getElementById('barcodeSellForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        handleScannedCode(document.getElementById('scanCodeInput').value);
+      });
+
+      document.getElementById('startCameraBtn').addEventListener('click', async () => {
+        const msgEl = document.getElementById('scanStatusMsg');
+        const vid = document.getElementById('scanVideo');
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          msgEl.textContent = 'এই ব্রাউজারে ক্যামেরা সাপোর্ট নেই—নিচে কোড লিখুন বা USB স্ক্যানার ব্যবহার করুন।';
+          return;
+        }
+        try {
+          cameraStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
+          vid.srcObject = cameraStream;
+          vid.hidden = false;
+          if ('BarcodeDetector' in window) {
+            const detector = new window.BarcodeDetector();
+            msgEl.textContent = 'ক্যামেরার সামনে বারকোড ধরুন...';
+            scanInterval = setInterval(async () => {
+              try {
+                const codes = await detector.detect(vid);
+                if (codes && codes.length) {
+                  handleScannedCode(codes[0].rawValue);
+                }
+              } catch (err) {}
+            }, 350);
+          } else {
+            msgEl.textContent = 'ক্যামেরা চালু হয়েছে; অটো স্ক্যান না হলে নিচে কোড লিখুন।';
+          }
+        } catch (err) {
+          msgEl.textContent = 'ক্যামেরা অনুমতি পাওয়া যায়নি—নিচে বারকোড কোড লিখুন।';
+        }
+      });
+
+      document.querySelectorAll('[data-hist-filter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          histFilter = btn.getAttribute('data-hist-filter');
+          document.querySelectorAll('[data-hist-filter]').forEach((b) => {
+            const active = b.getAttribute('data-hist-filter') === histFilter;
+            b.className = active
+              ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+              : 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm';
+          });
+          renderHistory();
+        });
+      });
+
+      const CLOUD_URL_KEY = 'rocky_sticker_cloud_url';
+      const LAST_BACKUP_KEY = 'rocky_sticker_last_backup';
+
+      function updateLastBackupLabel(stamp) {
+        const el = document.getElementById('lastBackupTime');
+        if (!el) return;
+        const val = stamp || (() => { try { return localStorage.getItem(LAST_BACKUP_KEY); } catch (e) { return ''; } })();
+        el.textContent = val ? `শেষ ব্যাকআপ: ${val}` : 'শেষ ব্যাকআপ: এখনো নেওয়া হয়নি';
+      }
+
+      function markBackupNow() {
+        const stamp = new Date().toLocaleString('bn-BD', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'short' });
+        try { localStorage.setItem(LAST_BACKUP_KEY, stamp); } catch (e) {}
+        updateLastBackupLabel(stamp);
+      }
+
+      function applyRestoredData(raw) {
+        const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
+        if (parsed && Array.isArray(parsed.drawers) && Array.isArray(parsed.items)) {
+          state = parsed;
+          saveState();
+          document.getElementById('restoreBackupInput').value = '';
+          closeModal('backupModal');
+          showToast('সব ডেটা ও এন্ট্রি সফলভাবে রিস্টোর হয়েছে');
+          renderAll();
+          return true;
+        }
+        showToast('সঠিক ব্যাকআপ ফরম্যাট নয়');
+        return false;
+      }
+
+      updateLastBackupLabel();
+      try {
+        const savedCloudUrl = localStorage.getItem(CLOUD_URL_KEY);
+        const urlInput = document.getElementById('cloudSyncUrlInput');
+        if (savedCloudUrl && urlInput) urlInput.value = savedCloudUrl;
+      } catch (e) {}
+
+      document.getElementById('shareBackupBtn')?.addEventListener('click', async () => {
+        const payload = JSON.stringify(state);
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: 'রকি স্টিকার ঘর — দোকানের ব্যাকআপ', text: payload });
+            markBackupNow();
+            showToast('ব্যাকআপ শেয়ার সম্পন্ন হয়েছে');
+            return;
+          } catch (err) {}
+        }
+        try { navigator.clipboard.writeText(payload); } catch (e) {}
+        markBackupNow();
+        showToast('ব্যাকআপ কপি হয়েছে — WhatsApp বা Drive-এ সেভ করুন');
+      });
+
+      document.getElementById('copyBackupBtn').addEventListener('click', () => {
+        try { navigator.clipboard.writeText(JSON.stringify(state)); } catch (e) {}
+        markBackupNow();
+        closeModal('backupModal');
+        showToast('ব্যাকআপ তথ্য কপি হয়েছে');
+      });
+
+      document.getElementById('pushCloudBtn')?.addEventListener('click', async () => {
+        const url = (document.getElementById('cloudSyncUrlInput')?.value || '').trim();
+        if (!url) {
+          showToast('আগে ক্লাউড সিঙ্ক লিংক দিন');
+          return;
+        }
+        try { localStorage.setItem(CLOUD_URL_KEY, url); } catch (e) {}
+        try {
+          const res = await fetch(url, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(state)
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          markBackupNow();
+          showToast('ক্লাউডে সব ডেটা সেভ হয়েছে!');
+        } catch (err) {
+          showToast('ক্লাউডে সেভ করা যায়নি — লিংক বা নেটওয়ার্ক দেখুন');
+        }
+      });
+
+      document.getElementById('pullCloudBtn')?.addEventListener('click', async () => {
+        const url = (document.getElementById('cloudSyncUrlInput')?.value || '').trim();
+        if (!url) {
+          showToast('আগে ক্লাউড সিঙ্ক লিংক দিন');
+          return;
+        }
+        try { localStorage.setItem(CLOUD_URL_KEY, url); } catch (e) {}
+        try {
+          const res = await fetch(url);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          applyRestoredData(data);
+        } catch (err) {
+          showToast('ক্লাউড থেকে ডেটা আনা যায়নি');
+        }
+      });
+
+      document.getElementById('restoreFileInput')?.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            applyRestoredData(String(reader.result || ''));
+          } catch (err) {
+            showToast('ফাইল থেকে ডেটা পড়া যায়নি');
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById('restoreBackupBtn').addEventListener('click', () => {
+        const raw = document.getElementById('restoreBackupInput').value.trim();
+        if (!raw) return;
+        try {
+          applyRestoredData(raw);
+        } catch (err) {
+          showToast('ব্যাকআপ ডেটা পড়া যায়নি');
+        }
+      });
+
+      document.getElementById('resetDemoBtn').addEventListener('click', () => {
+        state = JSON.parse(JSON.stringify(defaultState));
+        saveState();
+        closeModal('backupModal');
+        showToast('প্রাথমিক ডেটা রিসেট হয়েছে');
+        renderAll();
+      });
+
+      const toggleProfitBtn = document.getElementById('toggleProfitBtn');
+      const toggleLedgerBtn = document.getElementById('toggleLedgerBtn');
+      const panelProfitLoss = document.getElementById('panelProfitLoss');
+      const panelLedgerSheet = document.getElementById('panelLedgerSheet');
+
+      if (toggleProfitBtn && panelProfitLoss) {
+        toggleProfitBtn.addEventListener('click', () => {
+          const willOpen = panelProfitLoss.hidden;
+          panelProfitLoss.hidden = !willOpen;
+          toggleProfitBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+          if (willOpen && panelLedgerSheet) {
+            panelLedgerSheet.hidden = true;
+            if (toggleLedgerBtn) toggleLedgerBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      if (toggleLedgerBtn && panelLedgerSheet) {
+        toggleLedgerBtn.addEventListener('click', () => {
+          const willOpen = panelLedgerSheet.hidden;
+          panelLedgerSheet.hidden = !willOpen;
+          toggleLedgerBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+          if (willOpen && panelProfitLoss) {
+            panelProfitLoss.hidden = true;
+            if (toggleProfitBtn) toggleProfitBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      let hideProfit = false;
+
+      function renderProfitLoss() {
+        const incEl = document.getElementById('plIncome');
+        const expEl = document.getElementById('plExpense');
+        const stockEl = document.getElementById('plStockProfit');
+        const netEl = document.getElementById('plNetProfit');
+        if (!incEl || !expEl || !stockEl || !netEl) return;
+
+        const stockProfit = state.items.reduce((s, it) => s + Math.max(0, (Number(it.price || 0) - Number(it.costPrice || 0)) * Number(it.qty || 0)), 0);
+        const net = Number(state.todayIncome || 0) - Number(state.todayExpense || 0);
+
+        incEl.textContent = fmt(state.todayIncome);
+        expEl.textContent = fmt(state.todayExpense);
+        stockEl.textContent = hideProfit ? '####' : fmt(stockProfit);
+        netEl.textContent = (net < 0 ? '-' : '') + fmt(Math.abs(net));
+        netEl.className = `font-mono text-mono-md tabular-nums ${net >= 0 ? 'text-light-secondary' : 'text-light-error'}`;
+      }
+
+      function renderLedgerSheet() {
+        const rowsEl = document.getElementById('ledgerSheetRows');
+        if (!rowsEl) return;
+        rowsEl.innerHTML = '';
+        const onlineTotal = getOnlineTotal();
+        const totalCash = state.drawers.reduce((s, d) => s + d.balance, 0);
+
+        state.drawers.forEach((d) => {
+          const row = document.createElement('div');
+          row.className = 'p-gutter-xs px-gutter-sm rounded bg-light-surface-container-low flex items-center justify-between gap-gutter-sm';
+          row.innerHTML = `
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${d.name}</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-secondary">${fmt(d.balance)}</span>
+          `;
+          rowsEl.appendChild(row);
+        });
+
+        const onlineRow = document.createElement('div');
+        onlineRow.className = 'p-gutter-xs px-gutter-sm rounded bg-light-surface-container-low flex items-center justify-between gap-gutter-sm';
+        onlineRow.innerHTML = `
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">৫. অনলাইন ক্যাশ (মোট)</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-tertiary">${fmt(onlineTotal)}</span>
+        `;
+        rowsEl.appendChild(onlineRow);
+
+        const totalRow = document.createElement('div');
+        totalRow.className = 'p-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-between gap-gutter-sm';
+        totalRow.innerHTML = `
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">সর্বমোট (নগদ + অনলাইন)</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">${fmt(totalCash + onlineTotal)}</span>
+        `;
+        rowsEl.appendChild(totalRow);
+      }
+
+      const copySheetBtn = document.getElementById('copySheetBtn');
+      if (copySheetBtn) {
+        copySheetBtn.addEventListener('click', () => {
+          const onlineParts = ensureOnlineParts();
+          const onlineTotal = getOnlineTotal();
+          const totalCash = state.drawers.reduce((s, d) => s + d.balance, 0);
+          const lines = [
+            'রকি স্টিকার ঘর — হিসাবপত্র',
+            ...state.drawers.map((d) => `${d.name}: ${fmt(d.balance)}`),
+            `৫. অনলাইন ক্যাশ: ${fmt(onlineTotal)} (মেইন: ${fmt(onlineParts.main || 0)}, চাবি: ${fmt(onlineParts.key || 0)}, জেরক্স: ${fmt(onlineParts.xerox || 0)}, হেলমেট: ${fmt(onlineParts.helmet || 0)})`,
+            `সর্বমোট: ${fmt(totalCash + onlineTotal)}`,
+            `আজকের আয়: ${fmt(state.todayIncome)} | আজকের খরচ: ${fmt(state.todayExpense)}`
+          ];
+          try { navigator.clipboard.writeText(lines.join('\n')); } catch (e) {}
+          showToast('হিসাবপত্র কপি হয়েছে');
+        });
+      }
+
+      function inferAccIdFromLabel(label) {
+        const str = String(label || '');
+        if (str.includes('১.')) return 'drawer-1';
+        if (str.includes('২.')) return 'drawer-2';
+        if (str.includes('৩.')) return 'drawer-3';
+        if (str.includes('৪.')) return 'drawer-4';
+        if (str.includes('চাবি')) return 'online-key';
+        if (str.includes('জেরক্স') || str.includes('ছবি')) return 'online-xerox';
+        if (str.includes('হেলমেট')) return 'online-helmet';
+        return 'online-main';
+      }
+
+      function applyTxEffect(tx, sign) {
+        const amt = Number(tx.amount || 0);
+        if (!amt) return;
+        if (tx.type === 'transfer' && String(tx.account || '').includes('→')) {
+          const parts = String(tx.account).split('→');
+          adjustAcc(inferAccIdFromLabel(parts[0]), -sign * amt);
+          adjustAcc(inferAccIdFromLabel(parts[1]), sign * amt);
+        } else if (tx.type === 'income') {
+          adjustAcc(inferAccIdFromLabel(tx.account), sign * amt);
+          state.todayIncome = Math.max(0, Number(state.todayIncome || 0) + sign * amt);
+        } else if (tx.type === 'expense') {
+          adjustAcc(inferAccIdFromLabel(tx.account), -sign * amt);
+          state.todayExpense = Math.max(0, Number(state.todayExpense || 0) + sign * amt);
+        }
+      }
+
+      function openEditTxModal(txId) {
+        const tx = state.transactions.find((t) => t.id === txId);
+        if (!tx) return;
+        document.getElementById('editTxId').value = tx.id;
+        document.getElementById('editTxTitle').value = tx.title;
+        document.getElementById('editTxAmount').value = tx.amount;
+        document.getElementById('editTxType').value = tx.type || 'income';
+        const accEl = document.getElementById('editTxAccount');
+        if (accEl) accEl.value = inferAccIdFromLabel(tx.account);
+        openModal('editTxModal');
+      }
+
+      document.getElementById('editTxForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const id = document.getElementById('editTxId').value;
+        const title = document.getElementById('editTxTitle').value.trim();
+        const amount = Number(document.getElementById('editTxAmount').value);
+        const type = document.getElementById('editTxType').value;
+        const newAcc = document.getElementById('editTxAccount')?.value;
+        const tx = state.transactions.find((t) => t.id === id);
+        if (!tx || !title || amount <= 0) return;
+
+        applyTxEffect(tx, -1);
+        tx.title = title;
+        tx.amount = amount;
+        tx.type = type;
+        if (type !== 'transfer' && newAcc) {
+          tx.account = getAccLabel(newAcc);
+        }
+        applyTxEffect(tx, 1);
+
+        saveState();
+        closeModal('editTxModal');
+        showToast('লেনদেন আপডেট হয়েছে');
+        renderAll();
+      });
+
+      document.getElementById('deleteTxBtn').addEventListener('click', () => {
+        const id = document.getElementById('editTxId').value;
+        const tx = state.transactions.find((t) => t.id === id);
+        if (!tx) return;
+        applyTxEffect(tx, -1);
+        state.transactions = state.transactions.filter((t) => t.id !== id);
+        saveState();
+        closeModal('editTxModal');
+        showToast('লেনদেন ডিলিট হয়েছে');
+        renderAll();
+      });
+
+      document.getElementById('togglePrivacyBtn')?.addEventListener('click', () => {
+        hideProfit = !hideProfit;
+        const iconEl = document.getElementById('privacyIcon');
+        if (iconEl) iconEl.textContent = hideProfit ? 'visibility_off' : 'visibility';
+        renderDashboard();
+        showToast(hideProfit ? 'লাভের হিসাব লুকানো হয়েছে' : 'লাভের হিসাব দেখানো হচ্ছে');
+      });
+
+      function renderLowStock() {
+        const listEl = document.getElementById('lowStockList');
+        if (!listEl) return;
+        const lowItems = state.items.filter((it) => Number(it.qty || 0) <= 5);
+        listEl.innerHTML = '';
+        if (!lowItems.length) {
+          listEl.innerHTML = '<p data-design-text-token="body-md" class="p-gutter-md rounded bg-light-surface-container-low text-light-secondary font-body text-body-md text-center">সব আইটেমে যথেষ্ট স্টক আছে!</p>';
+          return;
+        }
+        lowItems.forEach((it) => {
+          const row = document.createElement('div');
+          row.className = 'p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-sm';
+          row.innerHTML = `
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">${it.name}</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm ${it.qty <= 0 ? 'text-light-error' : 'text-light-on-surface-variant'}">বাকি স্টক: ${it.qty} পিস</span>
+            </div>
+            <button data-restock-id="${it.id}" type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">স্টক ইন</span>
+            </button>
+          `;
+          row.querySelector('[data-restock-id]').addEventListener('click', () => {
+            closeModal('lowStockModal');
+            document.getElementById('openPurchaseBtn')?.click();
+            const sel = document.getElementById('purchaseItemSelect');
+            if (sel) sel.value = it.id;
+          });
+          listEl.appendChild(row);
+        });
+      }
+
+      document.getElementById('dashGoPosBtn')?.addEventListener('click', () => switchView('pos'));
+      document.getElementById('dashQuickPosBtn')?.addEventListener('click', () => switchView('pos'));
+      document.getElementById('dashQuickStockBtn')?.addEventListener('click', () => switchView('stock'));
+      document.getElementById('dashQuickPurchaseBtn')?.addEventListener('click', () => document.getElementById('openPurchaseBtn')?.click());
+      document.getElementById('dashQuickScanBtn')?.addEventListener('click', () => openScanModal());
+      document.getElementById('dashLowStockBtn')?.addEventListener('click', () => {
+        renderLowStock();
+        openModal('lowStockModal');
+      });
+      document.getElementById('dashOpenLowStockBtn')?.addEventListener('click', () => {
+        renderLowStock();
+        openModal('lowStockModal');
+      });
+      document.getElementById('dashOpenOwnerCostBtn')?.addEventListener('click', () => openModal('ownerCostModal'));
+
+      function renderDashboard() {
+        const totalCash = state.drawers.reduce((s, d) => s + d.balance, 0);
+        const onlineParts = ensureOnlineParts();
+        const onlineTotal = getOnlineTotal();
+        state.upiBalance = onlineTotal;
+        const dueOnly = state.dues.filter((d) => d.type === 'due');
+        const totalDue = dueOnly.reduce((s, d) => s + d.amount, 0);
+
+        document.getElementById('dashTotalCash').textContent = fmt(totalCash);
+        document.getElementById('dashTotalUpi').textContent = fmt(onlineTotal);
+        document.getElementById('dashTodayIncome').textContent = fmt(state.todayIncome);
+        document.getElementById('dashTodayExpense').textContent = fmt(state.todayExpense);
+        document.getElementById('dashTotalDue').textContent = fmt(totalDue);
+        document.getElementById('dashDueCount').textContent = `${dueOnly.length} জন কাস্টমার বাকি`;
+
+        const totalQty = state.items.reduce((s, it) => s + Math.max(0, Number(it.qty || 0)), 0);
+        const stockCost = state.items.reduce((s, it) => s + Math.max(0, Number(it.costPrice || 0) * Number(it.qty || 0)), 0);
+        const potentialProfit = state.items.reduce((s, it) => s + Math.max(0, (Number(it.price || 0) - Number(it.costPrice || 0)) * Number(it.qty || 0)), 0);
+        const lowCount = state.items.filter((it) => Number(it.qty || 0) <= 5).length;
+
+        const qtyEl = document.getElementById('dashStockQty');
+        const costEl = document.getElementById('dashStockCost');
+        const profEl = document.getElementById('dashPotentialProfit');
+        const lowEl = document.getElementById('dashLowStockCount');
+        if (qtyEl) qtyEl.textContent = `${totalQty} পিস`;
+        if (costEl) costEl.textContent = fmt(stockCost);
+        if (profEl) profEl.textContent = hideProfit ? '####' : fmt(potentialProfit);
+        if (lowEl) lowEl.textContent = `${lowCount}টি আইটেম`;
+
+        renderProfitLoss();
+        renderLedgerSheet();
+
+        const drawersEl = document.getElementById('drawersContainer');
+        drawersEl.innerHTML = '';
+        state.drawers.forEach((d) => {
+          const row = document.createElement('div');
+          row.className = 'p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm';
+          row.innerHTML = `
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${d.name}</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-secondary">${fmt(d.balance)}</span>
+          `;
+          drawersEl.appendChild(row);
+        });
+
+        const onlineCard = document.createElement('div');
+        onlineCard.className = 'p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs';
+        onlineCard.innerHTML = `
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">৫. অনলাইন ক্যাশ (একই অ্যাকাউন্ট)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-tertiary">${fmt(onlineTotal)}</span>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-xs pt-gutter-xs border-t border-light-surface-container">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant">মেইন/মজুরি: ${fmt(onlineParts.main || 0)}</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant">চাবি: ${fmt(onlineParts.key || 0)}</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant">জেরক্স/ছবি: ${fmt(onlineParts.xerox || 0)}</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant">হেলমেট: ${fmt(onlineParts.helmet || 0)}</span>
+          </div>
+        `;
+        drawersEl.appendChild(onlineCard);
+
+        const recentEl = document.getElementById('recentTransactionsList');
+        recentEl.innerHTML = '';
+        state.transactions.slice(0, 4).forEach((tx) => {
+          recentEl.appendChild(buildTxRow(tx));
+        });
+      }
+
+      function buildTxRow(tx) {
+        const isInc = tx.type === 'income';
+        const isExp = tx.type === 'expense';
+        const row = document.createElement('div');
+        row.className = 'p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm';
+        row.innerHTML = `
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${tx.title}</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">${tx.account} · ${tx.time}</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums ${isInc ? 'text-light-secondary' : isExp ? 'text-light-error' : 'text-light-tertiary'}">${isInc ? '+' : isExp ? '-' : ''}${fmt(tx.amount)}</span>
+            <button data-edit-tx type="button" aria-label="এডিট করুন" class="p-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+            </button>
+          </div>
+        `;
+        row.querySelector('[data-edit-tx]').addEventListener('click', () => openEditTxModal(tx.id));
+        return row;
+      }
+
+      let posCategory = 'all';
+
+      function getItemCategory(it) {
+        const n = String(it.name || '').toLowerCase();
+        if (n.includes('হেলমেট') || n.includes('ভাইজর')) return 'helmet';
+        if (n.includes('স্টিকার') || n.includes('র‍্যাপ') || n.includes('ট্যাঙ্ক')) return 'sticker';
+        return 'other';
+      }
+
+      document.querySelectorAll('[data-pos-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          posCategory = btn.getAttribute('data-pos-cat') || 'all';
+          document.querySelectorAll('[data-pos-cat]').forEach((b) => {
+            const active = b.getAttribute('data-pos-cat') === posCategory;
+            b.className = active
+              ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0'
+              : 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0';
+          });
+          renderPOS();
+        });
+      });
+
+      function renderPOS() {
+        const q = document.getElementById('searchInput').value.trim().toLowerCase();
+        const filtered = state.items.filter((it) => {
+          const matchQ = it.name.toLowerCase().includes(q) || (it.barcode || '').toLowerCase().includes(q);
+          const matchCat = posCategory === 'all' || getItemCategory(it) === posCategory;
+          return matchQ && matchCat;
+        });
+        const listEl = document.getElementById('itemsList');
+        listEl.innerHTML = '';
+
+        if (!filtered.length) {
+          const empty = document.createElement('p');
+          empty.className = 'p-gutter-md rounded-md bg-light-surface-container-low text-light-on-surface-variant font-body text-body-md text-center';
+          empty.textContent = 'কোনো আইটেম পাওয়া যায়নি';
+          listEl.appendChild(empty);
+          return;
+        }
+
+        filtered.forEach((item) => {
+          const isOut = item.qty <= 0;
+          const isLow = item.qty > 0 && item.qty <= 3;
+          const isExp = expandedItemId === item.id;
+          const inCart = cart.find((c) => c.id === item.id);
+
+          const card = document.createElement('article');
+          card.className = 'p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-sm';
+
+          const badgeClass = isOut
+            ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm tabular-nums shrink-0'
+            : isLow
+            ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm tabular-nums shrink-0'
+            : 'px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums shrink-0';
+
+          card.innerHTML = `
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${item.name}</h3>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">${fmt(item.price)}</p>
+              </div>
+              <span data-design-text-token="label-sm" class="${badgeClass}">${isOut ? 'স্টক শেষ (0)' : isLow ? `কম স্টক: ${item.qty}` : `স্টক: ${item.qty}`}</span>
+            </header>
+            ${isExp ? `
+              <div class="grid grid-cols-2 gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">নতুন দাম (₹)</span>
+                  <input data-edit-price type="number" min="1" value="${item.price}" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface" />
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">স্টক সংখ্যা</span>
+                  <input data-edit-qty type="number" min="0" value="${item.qty}" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface" />
+                </label>
+                <button data-save-btn type="button" class="col-span-2 py-gutter-xs px-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">
+                  <span data-design-text-token="label-lg">আপডেট করুন</span>
+                </button>
+              </div>
+            ` : ''}
+            <footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-surface-container">
+              <div class="flex items-center gap-gutter-xs">
+                <button data-toggle-edit type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">${isExp ? 'close' : 'edit'}</span>
+                  <span data-design-text-token="label-sm">${isExp ? 'বন্ধ' : 'এডিট'}</span>
+                </button>
+                <button data-barcode-btn type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+                  <span data-design-text-token="label-sm">বারকোড</span>
+                </button>
+              </div>
+              <button data-sell-btn type="button" ${isOut ? 'disabled' : ''} class="${isOut ? 'px-gutter-md py-gutter-xs rounded bg-light-surface-container-highest text-light-on-surface-variant font-label text-label-lg opacity-60 cursor-not-allowed' : 'px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-lg'}">
+                <span data-design-text-token="label-lg">${isOut ? 'স্টক শেষ' : inCart ? `+ বিলে যোগ (${inCart.qty})` : '+ বিলে যোগ'}</span>
+              </button>
+            </footer>
+          `;
+
+          card.querySelector('[data-toggle-edit]').addEventListener('click', () => {
+            expandedItemId = isExp ? null : item.id;
+            renderPOS();
+          });
+
+          card.querySelector('[data-barcode-btn]').addEventListener('click', () => {
+            openStickerModal(item.id);
+          });
+
+          if (isExp) {
+            card.querySelector('[data-save-btn]').addEventListener('click', () => {
+              const np = Number(card.querySelector('[data-edit-price]').value);
+              const nq = Number(card.querySelector('[data-edit-qty]').value);
+              if (np > 0 && nq >= 0) {
+                item.price = np;
+                item.qty = nq;
+                expandedItemId = null;
+                saveState();
+                showToast('তথ্য আপডেট হয়েছে');
+                renderAll();
+              }
+            });
+          }
+
+          card.querySelector('[data-sell-btn]').addEventListener('click', () => addToCart(item));
+
+          listEl.appendChild(card);
+        });
+      }
+
+      function renderDue() {
+        const dueOnly = state.dues.filter((d) => d.type === 'due');
+        const totalDue = dueOnly.reduce((s, d) => s + d.amount, 0);
+        document.getElementById('duePageTotal').textContent = fmt(totalDue);
+
+        const listEl = document.getElementById('dueListContainer');
+        listEl.innerHTML = '';
+        state.dues.forEach((d) => {
+          const card = document.createElement('article');
+          card.className = 'p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm';
+          card.innerHTML = `
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${d.customer}</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">${d.note}</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums ${d.type === 'due' ? 'text-light-error' : 'text-light-secondary'}">${fmt(d.amount)}</span>
+              ${d.type === 'due' ? `<button data-settle-due type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-sm"><span data-design-text-token="label-sm">জমা নিন</span></button>` : ''}
+            </div>
+          `;
+          if (d.type === 'due') {
+            card.querySelector('[data-settle-due]').addEventListener('click', () => {
+              state.drawers[0].balance += d.amount;
+              state.todayIncome += d.amount;
+              state.transactions.unshift({
+                id: 't' + Date.now(),
+                type: 'income',
+                title: `${d.customer} (বাকি আদায়)`,
+                account: state.drawers[0].name,
+                amount: d.amount,
+                time: 'এখনই'
+              });
+              state.dues = state.dues.filter((x) => x.id !== d.id);
+              saveState();
+              showToast(`${d.customer}-এর বাকি জমা হয়েছে`);
+              renderAll();
+            });
+          }
+          listEl.appendChild(card);
+        });
+      }
+
+      function getTrackKey(tx) {
+        const acc = String(tx.account || '');
+        if (tx.type === 'transfer' || acc.includes('→')) return 'ট্রান্সফার';
+        if (acc.includes('১.')) return 'ট্র্যাক ১ — মেইন ক্যাশ';
+        if (acc.includes('২.')) return 'ট্র্যাক ২ — চাবি ক্যাশ';
+        if (acc.includes('৩.')) return 'ট্র্যাক ৩ — জেরক্স ও ছবি';
+        if (acc.includes('৪.')) return 'ট্র্যাক ৪ — হেলমেট ক্যাশ';
+        if (acc.includes('৫.') || acc.includes('অনলাইন')) return 'ট্র্যাক ৫ — অনলাইন ক্যাশ';
+        return 'অন্যান্য';
+      }
+
+      function renderHistory() {
+        const listEl = document.getElementById('fullHistoryList');
+        listEl.innerHTML = '';
+        if (histFilter === 'tracks') {
+          const groups = new Map();
+          state.transactions.forEach((tx) => {
+            const key = getTrackKey(tx);
+            if (!groups.has(key)) groups.set(key, []);
+            groups.get(key).push(tx);
+          });
+          groups.forEach((txs, label) => {
+            const net = txs.reduce((s, t) => s + (t.type === 'income' ? Number(t.amount || 0) : t.type === 'expense' ? -Number(t.amount || 0) : 0), 0);
+            const card = document.createElement('section');
+            card.className = 'p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs';
+            card.innerHTML = `
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-xs border-b border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${label} (${txs.length})</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums ${net >= 0 ? 'text-light-secondary' : 'text-light-error'}">${net < 0 ? '-' : '+'}${fmt(Math.abs(net))}</span>
+              </div>
+              <div data-track-rows class="flex flex-col gap-gutter-xs"></div>
+            `;
+            const rowsWrap = card.querySelector('[data-track-rows]');
+            txs.forEach((tx) => rowsWrap.appendChild(buildTxRow(tx)));
+            listEl.appendChild(card);
+          });
+          return;
+        }
+        const list = histFilter === 'all' ? state.transactions : state.transactions.filter((t) => t.type === histFilter);
+        list.forEach((tx) => listEl.appendChild(buildTxRow(tx)));
+      }
+
+      function renderTally() {
+        const listEl = document.getElementById('tallyList');
+        listEl.innerHTML = '';
+        let sum = 0;
+        state.drawers.forEach((d) => {
+          sum += d.balance;
+          const row = document.createElement('div');
+          row.className = 'p-gutter-sm rounded bg-light-surface-container-low flex items-center justify-between';
+          row.innerHTML = `
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${d.name}</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">${fmt(d.balance)}</span>
+          `;
+          listEl.appendChild(row);
+        });
+        document.getElementById('tallyTotalDisplay').textContent = fmt(sum);
+      }
+
+      function renderOwnerCosts() {
+        const listEl = document.getElementById('ownerCostList');
+        listEl.innerHTML = '';
+        state.items.forEach((item) => {
+          const cost = Number(item.costPrice || 0);
+          const profit = item.price - cost;
+          const row = document.createElement('div');
+          row.className = 'p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-sm';
+          row.innerHTML = `
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${item.name}</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">বিক্রি: ${fmt(item.price)} · লাভ: ${fmt(profit)}</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <input data-cost-input type="number" min="0" value="${cost}" class="w-20 px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface" />
+              <button data-save-cost type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-sm">
+                <span data-design-text-token="label-sm">সেভ</span>
+              </button>
+            </div>
+          `;
+          row.querySelector('[data-save-cost]').addEventListener('click', () => {
+            const val = Number(row.querySelector('[data-cost-input]').value);
+            if (val >= 0) {
+              item.costPrice = val;
+              saveState();
+              showToast(`${item.name}-এর কেনা দাম সেভ হয়েছে`);
+              renderOwnerCosts();
+            }
+          });
+          listEl.appendChild(row);
+        });
+      }
+
+      function renderAll() {
+        renderDashboard();
+        renderPOS();
+        renderCart();
+        renderDue();
+        renderHistory();
+      }
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>
