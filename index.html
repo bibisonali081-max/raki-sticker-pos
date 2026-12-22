@@ -5,9 +5,9 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="রকি স্টিকার ঘর">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 128 128&#39;%3E%3Crect width=&#39;128&#39; height=&#39;128&#39; rx=&#39;28&#39; fill=&#39;%239B2F00&#39;/%3E%3Crect x=&#39;8&#39; y=&#39;8&#39; width=&#39;112&#39; height=&#39;112&#39; rx=&#39;22&#39; fill=&#39;none&#39; stroke=&#39;%23FFDBD0&#39; stroke-width=&#39;4&#39;/%3E%3Ctext x=&#39;64&#39; y=&#39;84&#39; font-size=&#39;68&#39; font-weight=&#39;700&#39; text-anchor=&#39;middle&#39; fill=&#39;%23FFECE7&#39; font-family=&#39;sans-serif&#39;%3E%E0%A6%B0%3C/text%3E%3C/svg%3E">
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 128 128&#39;%3E%3Crect width=&#39;128&#39; height=&#39;128&#39; rx=&#39;28&#39; fill=&#39;%239B2F00&#39;/%3E%3Ctext x=&#39;64&#39; y=&#39;84&#39; font-size=&#39;68&#39; font-weight=&#39;700&#39; text-anchor=&#39;middle&#39; fill=&#39;%23FFECE7&#39; font-family=&#39;sans-serif&#39;%3E%E0%A6%B0%3C/text%3E%3C/svg%3E">
-  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%E0%A6%B0%E0%A6%95%E0%A6%BF%20%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%98%E0%A6%B0%20POS%22%2C%22short_name%22%3A%22%E0%A6%B0%E0%A6%95%E0%A6%BF%20POS%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23FCF9F4%22%2C%22theme_color%22%3A%22%2331302D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%200%20128%20128%27%253E%253Crect%2520width%3D%27128%27%2520height%3D%27128%27%2520rx%3D%2728%27%2520fill%3D%27%25239B2F00%27%2F%253E%253Ctext%2520x%3D%2764%27%2520y%3D%2784%27%2520font-size%3D%2768%27%2520font-weight%3D%27700%27%2520text-anchor%3D%27middle%27%2520fill%3D%27%2523FFECE7%27%2520font-family%3D%27sans-serif%27%253E%25E0%25A6%25B0%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <link rel="manifest" href="./manifest.json">
   <title>রকি স্টিকার ঘর — POS ও দোকানের হিসাব (মোবাইল)</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config" data-stitch-original-src="dca68cd24919086e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
@@ -170,8 +170,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <header class="sticky top-0 z-30 bg-light-inverse-surface text-light-inverse-on-surface px-page-margin py-gutter-sm border-b border-light-outline-variant">
       <div class="flex items-center justify-between gap-gutter-xs">
         <div class="flex items-center gap-gutter-sm min-w-0">
-          <div class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
-            <span data-design-text-token="headline-md" class="font-headline text-headline-md">র</span>
+          <div class="w-10 h-10 rounded-md overflow-hidden bg-light-surface-container-lowest flex items-center justify-center shrink-0 border border-light-outline-variant">
+            <img src="./logo.png" alt="রকি স্টিকার ঘর" class="w-full h-full object-cover">
           </div>
           <div class="flex flex-col min-w-0">
             <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-inverse-on-surface truncate">রকি স্টিকার ঘর</h1>
@@ -203,7 +203,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="p-gutter-md rounded-md bg-light-inverse-surface text-light-inverse-on-surface flex flex-col gap-gutter-sm">
           <div class="flex items-center justify-between gap-gutter-sm">
             <div class="flex items-center gap-gutter-sm min-w-0">
-              <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center font-display text-headline-md shrink-0">র</div>
+              <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-light-primary shrink-0">
+                <img src="./owner.jpg" alt="মালিক" class="w-full h-full object-cover">
+              </div>
               <div class="flex flex-col min-w-0">
                 <h2 data-design-text-token="title-md" class="font-title text-title-md truncate">রকি স্টিকার ঘর — প্রো POS</h2>
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-primary">বিলিং, স্টক ও ৫টি ক্যাশ বক্স একসাথে</span>
@@ -2609,6 +2611,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       renderAll();
     })();
   </script>
-
-
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
 </body></html>
